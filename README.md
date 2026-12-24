@@ -1,485 +1,339 @@
 <div align="center">
 
-<picture><source media="(max-width: 640px)" srcset="assets/hero-mobile.svg"><img alt="NeuroPulse — Leakage-Aware Agentic Stress Monitoring" src="assets/hero-final-v3.svg" width="100%"></picture>
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/neuro-pulse-mobile.svg">
+  <img alt="NeuroPulse — leakage-aware agentic stress monitoring" src="assets/neuro-pulse-hero.svg" width="100%">
+</picture>
 
-![NeuroPulse principles](assets/typing-v4.svg)
+# NeuroPulse
 
-### A two-agent AI system for physiological stress monitoring — reproduced, audited for data leakage, and advanced.
+**Physiological stress monitoring, measured honestly.**
 
- Contributors: Mr Muhammad Ayan Ali &nbsp;·&nbsp; & Umar Nasir
 <br>
-Supervisor: **Prof. Didar Hussain**
+
+[![Live App](https://img.shields.io/badge/OPEN-LIVE_APP-C6F432?style=for-the-badge&logo=streamlit&logoColor=0B0B0C)](https://neuropulse-stress-monitorg.streamlit.app)
+[![Open in Colab](https://img.shields.io/badge/RUN-IN_COLAB-FFFFFF?style=for-the-badge&logo=googlecolab&logoColor=0B0B0C)](https://colab.research.google.com/github/umarnasir123/stress-monitoring-system/blob/main/experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb)
+[![Base Paper](https://img.shields.io/badge/READ-BASE_PAPER-0B0B0C?style=for-the-badge&logo=doi&logoColor=C6F432)](https://doi.org/10.1007/s44196-026-01215-0)
 
 <br>
 
-[![Live App](https://img.shields.io/badge/▶_Live_App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://neuropulse-stress-monitorg.streamlit.app)
-[![Open in Colab](https://img.shields.io/badge/▶_Run_in-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Ayyano/neuropulse-stress-monitor/blob/main/experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb)
-[![Base Paper](https://img.shields.io/badge/Base_Paper-DOI_10.1007%2Fs44196--026--01215--0-1D4A36?style=for-the-badge)](https://doi.org/10.1007/s44196-026-01215-0)
-
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![scikit--learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![XGBoost](https://img.shields.io/badge/XGBoost-Tuned-337AB7?style=flat-square)](https://xgboost.readthedocs.io/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Dash](https://img.shields.io/badge/Dash-Clinical_UI-008DE4?style=flat-square&logo=plotly&logoColor=white)](https://dash.plotly.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-2E7D32?style=flat-square)](LICENSE)
-[![Evaluation](https://img.shields.io/badge/Evaluation-Held--Out_Participants-213B30?style=flat-square)](docs/RESULTS.md)
-
-**[Live Demo](https://neuropulse-stress-monitorg.streamlit.app)** ·
-**[Results](docs/RESULTS.md)** ·
-**[Methodology](docs/METHODOLOGY.md)** ·
-**[Reproducibility](docs/REPRODUCIBILITY.md)** ·
-**[Ethics & Limitations](docs/ETHICS_AND_LIMITATIONS.md)** ·
-**[Deployment](docs/DEPLOYMENT.md)**
+**Muhammad Ayan Ali** · **Umar Nasir** · **Prof. Didar Hussain**
 
 </div>
 
 ---
 
-> [!IMPORTANT]
-> **The question most stress-detection projects skip:** how much reported
-> performance survives when the test participants have *never been seen*
-> during training? NeuroPulse measures that gap instead of hiding it — then
-> builds an Advance System that closes part of it, honestly.
+<table>
+<tr>
+<td width="33%" align="center" bgcolor="#0B0B0C">
+<br>
+<font color="#C6F432"><b>64.17%</b></font><br>
+<font color="#FFFFFF"><b>HELD-OUT ACCURACY</b></font><br>
+<sub><font color="#FFFFFF">Advance System</font></sub>
+<br><br>
+</td>
+<td width="33%" align="center" bgcolor="#0B0B0C">
+<br>
+<font color="#C6F432"><b>0.452</b></font><br>
+<font color="#FFFFFF"><b>LEAKAGE-FREE F1</b></font><br>
+<sub><font color="#FFFFFF">Across 11 unseen people</font></sub>
+<br><br>
+</td>
+<td width="33%" align="center" bgcolor="#0B0B0C">
+<br>
+<font color="#C6F432"><b>0.631</b></font><br>
+<font color="#FFFFFF"><b>ROC-AUC</b></font><br>
+<sub><font color="#FFFFFF">Out-of-participant evaluation</font></sub>
+<br><br>
+</td>
+</tr>
+</table>
 
-NeuroPulse builds on Iqbal, Curry & Ullah (2026), *Agentic AI System for
-Stress Monitoring: A Multi-agent Healthcare Crew*
-([DOI: 10.1007/s44196-026-01215-0](https://doi.org/10.1007/s44196-026-01215-0)),
-which pairs a **Model Agent** with a **Clinical Summary Agent** over
-heart-rate (HR) and respiratory-rate (RR) signals from the public
-[Stress-Predict dataset](https://github.com/italha-d/Stress-Predict-Dataset).
-This repository reproduces that system, audits it under leakage-prone and
-leakage-free evaluation, contributes a tuned-XGBoost soft-voting ensemble,
-and extends it into a multimodal Advance System — with every number
-computed by the included code, traceable to the result files.
+## The question
 
-<div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
+Most stress-detection systems report how accurately they predict unseen
+rows. NeuroPulse asks the harder question:
 
-## At a glance
+> **How much performance remains when the people themselves are unseen?**
 
-<div align="center">
-<img src="assets/at-a-glance-v3.svg" alt="NeuroPulse at a glance — illustrated summary" width="100%">
-</div>
+This repository reproduces the base agentic system, separates leakage-prone
+from leakage-free evaluation, and advances the result with multimodal
+signals and deployable monitoring logic.
 
-<details>
-<summary><b>At a glance as a table (text version)</b></summary>
+---
+
+## Why this project is different
 
 | | |
-|---|---|
-| 🎯 **Problem** | Wearable stress detection that generalises to *unseen people*, not just unseen rows |
-| 🤖 **System** | Model Agent + Clinical Summary Agent (exactly two agents, as in the base paper) |
-| 🧪 **Evaluation** | Paper-style random split **vs** leakage-free held-out participants (23 train / 11 test, overlap = 0) |
-| 📈 **Advance System** | HR + RR + EDA + TEMP, personalised baseline deltas, soft voting, causal smoothing |
-| 🏆 **Best leakage-free** | **F1 0.452 · ROC-AUC 0.631** — ahead of base-paper RF on *every* metric |
-| 🚀 **Deliverables** | Live Streamlit app · Dash clinical UI · Colab notebooks · PDF reports · raw result CSVs |
+|:--|:--|
+| **PARTICIPANT-SAFE** | 23 participants for training; 11 unseen participants for testing |
+| **LEAKAGE-AWARE** | Random-split and held-out-participant regimes are reported separately |
+| **MULTIMODAL** | Heart rate, respiratory rate, EDA, and skin temperature |
+| **PERSON-RELATIVE** | Features use a personalised baseline from the first 300 seconds |
+| **REAL-TIME READY** | Causal 60-second smoothing and a threshold selected on training data |
+| **REPRODUCIBLE** | Colab notebooks, scripts, raw CSVs, reports, and figures included |
 
-</details>
-
-<div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
+---
 
 ## Headline results
 
-<div align="center">
-<img src="assets/headline-v3.svg" alt="Headline results — three evaluation regimes illustrated" width="100%">
-</div>
+| Evaluation regime | System | Accuracy | Precision | Recall | F1 | ROC-AUC |
+|:--|:--|--:|--:|--:|--:|--:|
+| Held-out participants | Base Random Forest | 57.56% | 0.357 | 0.334 | 0.345 | 0.518 |
+| Held-out participants | Proposed Soft Voting | 60.69% | 0.367 | 0.243 | 0.292 | 0.527 |
+| **Held-out participants** | **NeuroPulse Advance System** | **64.17%** | **0.463** | **0.441** | **0.452** | **0.631** |
+| Paper-style random split | Proposed Soft Voting | 74.20% | 0.695 | 0.376 | 0.488 | 0.773 |
+| Within-participant mean | Random Forest / ExtraTrees | 92.10% / 92.19% | — | — | 0.877 / 0.878 | 0.970 |
 
-Three evaluation regimes, reported separately and never mixed:
+<blockquote>
+<b>Honest reading.</b> The Advance System beats the reproduced base Random
+Forest on every leakage-free metric. Its accuracy remains below the
+66.55% majority baseline, so it is not positioned as a diagnostic device.
+F1 and ROC-AUC are reported beside accuracy to make that limitation visible.
+</blockquote>
 
-| Regime | System | Accuracy | Precision | Recall | F1 | ROC-AUC |
-|---|---|---:|---:|---:|---:|---:|
-| Leakage-free, held-out participants | Base paper Random Forest | 57.56% | 0.357 | 0.334 | 0.345 | 0.518 |
-| Leakage-free, held-out participants | Proposed Soft Voting (RF + tuned XGBoost) | 60.69% | 0.367 | 0.243 | 0.292 | 0.527 |
-| **Leakage-free, held-out participants** | **⭐ NeuroPulse Advance System** | **64.17%** | **0.463** | **0.441** | **0.452** | **0.631** |
-| Paper-style random split (seen participants) | Proposed Soft Voting | 74.20% | 0.695 | 0.376 | 0.488 | 0.773 |
-| Personalised within-participant (mean) | Random Forest / ExtraTrees | 92.10% / 92.19% | — | — | 0.877 / 0.878 | 0.970 |
+Full evidence: [`docs/RESULTS.md`](docs/RESULTS.md) ·
+[`results/all_experiment_results.csv`](results/all_experiment_results.csv)
 
-<div align="center">
-<picture><source media="(max-width: 640px)" srcset="assets/stats-mobile.svg"><img alt="Animated leakage-free ROC-AUC comparison" src="assets/stats-v4.svg" width="100%"></picture>
-</div>
-
-> [!NOTE]
-> **Honest reading.** The Advance System beats the base-paper Random Forest
-> on every leakage-free metric, yet its accuracy (64.17%) stays below the
-> 66.55% majority-class baseline — which detects no stress at all (F1 = 0).
-> That is exactly why this project reports F1 and ROC-AUC next to accuracy,
-> and why the base paper's 97% headline (undocumented split; not reproduced
-> under any documented split) is audited rather than repeated.
-> Full tables: [`docs/RESULTS.md`](docs/RESULTS.md) ·
-> raw values: [`results/all_experiment_results.csv`](results/all_experiment_results.csv)
-
-<div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
-
-## What we contributed
-
-<div align="center">
-<img src="assets/contributions-v3.svg" alt="What we contributed — illustrated summary" width="100%">
-</div>
-
-<details>
-<summary><b>Contributions as a table (text version)</b></summary>
-
-| # | Contribution | Why it matters |
-|---|---|---|
-| 1 | **Leakage audit** of the base system | Same pipeline, two regimes — quantifies how much "performance" is participant memorisation |
-| 2 | **Tuned XGBoost replaces AdaBoost** + **Soft Voting** with Random Forest | The proposed system; hyperparameter search on training participants only |
-| 3 | **Advance System**: EDA/TEMP + personalised first-300s baseline deltas | Multimodal, person-relative features that transfer to unseen participants |
-| 4 | **Causal 60s smoothing + training-selected threshold** | Deployable in real time; threshold chosen out-of-fold, never on test data |
-| 5 | **Two production UIs** with 1-page clinical PDF | Streamlit live app + Dash app, Mistral/Ollama summary with labelled non-LLM fallback |
-| 6 | **Full reproducibility package** | Notebooks, scripts, result CSVs, figures and PDF reports — rerun everything in Colab |
-
-</details>
-
-<div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
+---
 
 ## System architecture
 
-<div align="center">
-<img src="assets/architecture-v3.svg" alt="NeuroPulse system architecture — illustrated step by step" width="100%">
-</div>
-
-<details>
-<summary><b>Architecture as Mermaid diagram (text version)</b></summary>
-
 ```mermaid
 flowchart LR
-    subgraph Signals["Physiological signals"]
+    subgraph Signals["PHYSIOLOGICAL SIGNALS"]
         HR["Heart rate"]
         RR["Respiratory rate"]
         EDA["EDA"]
         TEMP["Skin temperature"]
     end
-    subgraph Agents["Two-agent core"]
-        MA["🤖 Model Agent<br/>RF + tuned XGBoost<br/>Soft Voting"]
-        CA["🩺 Clinical Summary Agent<br/>Mistral / Ollama<br/>labelled fallback"]
+
+    subgraph Core["TWO-AGENT CORE"]
+        MA["Model Agent<br/>RF + tuned XGBoost<br/>Soft voting"]
+        CA["Clinical Summary Agent<br/>Mistral / Ollama<br/>Labelled fallback"]
     end
+
     HR --> MA
     RR --> MA
-    EDA -. Advance only .-> MA
-    TEMP -. Advance only .-> MA
-    MA -->|"stress probability<br/>+ dynamic threshold"| CA
-    CA --> UI["Streamlit / Dash UI"]
-    CA --> PDF["1-page clinical PDF<br/>(ReportLab)"]
+    EDA -. "Advance only" .-> MA
+    TEMP -. "Advance only" .-> MA
+    MA -->|"Probability + threshold"| CA
+    CA --> UI["Streamlit / Dash"]
+    CA --> PDF["Clinical PDF"]
+
+    classDef black fill:#0B0B0C,stroke:#C6F432,color:#FFFFFF,stroke-width:2px
+    classDef lime fill:#C6F432,stroke:#FFFFFF,color:#0B0B0C,stroke-width:2px
+    class HR,RR,EDA,TEMP,MA,CA,UI,PDF black
+    class MA lime
 ```
 
-</details>
+The base and proposed systems use HR + RR. EDA, TEMP, personalised baseline
+deltas, causal smoothing, and the training-selected threshold belong only
+to the Advance System.
 
-Base and proposed systems use HR + RR exactly as in the base paper.
-EDA/TEMP, baseline deltas, causal smoothing and the training-selected
-threshold belong **only** to the Advance System.
+---
 
-<details>
-<summary><b>Codebase map — clickable Mermaid diagram (generated with GitDiagram)</b></summary>
-
-```mermaid
-%% Generated by https://gitdiagram.com/Ayyano/neuropulse-stress-monitor
-flowchart TD
-
-subgraph group_interfaces["User Interfaces"]
-  node_streamlit["Streamlit App<br/>[app.py]"]
-  node_dash["Dash Dashboard<br/>[app.py]"]
-end
-
-subgraph group_agents["Monitoring Agents"]
-  node_dashcore["Dash Agent Core<br/>[agents.py]"]
-  node_streamlitmodel["Streamlit Model Agent<br/>[app.py]"]
-  node_streamlitsummary["Streamlit Summary Agent<br/>[app.py]"]
-end
-
-subgraph group_research["Research Pipelines"]
-  node_realpipeline["Real-Data Evaluation"]
-  node_advance["Advance System"]
-  node_multimodal["Multimodal Features"]
-  node_leakageeval["Leakage Comparisons"]
-end
-
-subgraph group_outputs["Reports And Results"]
-  node_csvresults["Experiment Results"]
-  node_clinicalreport["Clinical PDF<br/>[agents.py]"]
-  node_dashcharts["Dashboard Charts<br/>[agents.py]"]
-  node_streamlitreport["Streamlit Report<br/>[app.py]"]
-end
-
-node_user(("Clinician / Researcher"))
-node_ollama{{"Ollama / Mistral"}}
-node_dataset[("Stress-Predict Data")]
-
-node_user -->|"provides data"| node_streamlit
-node_user -->|"provides data"| node_dash
-node_streamlit -->|"runs analysis"| node_streamlitmodel
-node_streamlitmodel -->|"passes assessment"| node_streamlitsummary
-node_streamlitsummary -.->|"requests summary"| node_ollama
-node_streamlit -->|"renders report"| node_streamlitreport
-node_dash -->|"calls agent"| node_dashcore
-node_dashcore -.->|"requests summary"| node_ollama
-node_dash -->|"requests PDF"| node_clinicalreport
-node_dash -->|"renders charts"| node_dashcharts
-node_dataset -->|"supplies samples"| node_realpipeline
-node_realpipeline -->|"writes metrics"| node_csvresults
-node_dataset -->|"supplies signals"| node_advance
-node_advance -->|"engineers features"| node_multimodal
-node_advance -->|"compares regimes"| node_leakageeval
-node_advance -.->|"records results"| node_csvresults
-node_dataset -.->|"loads samples"| node_dashcore
-
-click node_streamlit "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/app.py"
-click node_dash "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/app/app.py"
-click node_dashcore "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/app/agents.py"
-click node_streamlitmodel "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/app.py"
-click node_streamlitsummary "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/app.py"
-click node_realpipeline "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/experiments/real_dataset_pipeline.py"
-click node_advance "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/experiments/neuropulse_complete_advance_system.py"
-click node_multimodal "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/experiments/neuropulse_complete_advance_system.py"
-click node_leakageeval "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/experiments/neuropulse_complete_advance_system.py"
-click node_csvresults "https://github.com/Ayyano/neuropulse-stress-monitor/tree/main/results"
-click node_clinicalreport "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/app/agents.py"
-click node_dashcharts "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/app/agents.py"
-click node_streamlitreport "https://github.com/Ayyano/neuropulse-stress-monitor/blob/main/app.py"
-
-classDef toneNeutral fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#0f172a
-classDef toneBlue fill:#dbeafe,stroke:#2563eb,stroke-width:1.5px,color:#172554
-classDef toneAmber fill:#fef3c7,stroke:#d97706,stroke-width:1.5px,color:#78350f
-classDef toneMint fill:#dcfce7,stroke:#16a34a,stroke-width:1.5px,color:#14532d
-classDef toneRose fill:#ffe4e6,stroke:#e11d48,stroke-width:1.5px,color:#881337
-classDef toneIndigo fill:#e0e7ff,stroke:#4f46e5,stroke-width:1.5px,color:#312e81
-classDef toneTeal fill:#ccfbf1,stroke:#0f766e,stroke-width:1.5px,color:#134e4a
-class node_streamlit,node_dash toneBlue
-class node_dashcore,node_streamlitmodel,node_streamlitsummary,node_dataset toneAmber
-class node_realpipeline,node_advance,node_multimodal,node_leakageeval toneMint
-class node_csvresults,node_clinicalreport,node_dashcharts,node_streamlitreport toneRose
-class node_user,node_ollama toneIndigo
-```
-
-</details>
-
-<div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
-
-## Live application
-
-**[▶ neuropulse-stress-monitorg.streamlit.app](https://neuropulse-stress-monitorg.streamlit.app)**
-
-- **Patient Q&A & 1-Page PDF** — guided assessment with a printable clinical summary
-- **CSV Session / Held-Out Participant** — upload a session, score it with the trained ensemble
-- **Leakage-Free Benchmarks & Audit** — held-out-participant metrics, participant lists, overlap = 0
-
-> The deployed app serves the proposed HR/RR system. The multimodal Advance
-> System is evaluated in the notebooks and reports.
-
-<div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
-
-## Evidence gallery
-
-<div align="center">
-<img src="assets/evidence-v3.svg" alt="Evidence gallery guide — what to look for in each figure" width="100%">
-</div>
+## What was contributed
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="assets/figures/fig_base_vs_advance.png" alt="Base vs Advance comparison"><br><b>Base vs Advance</b> — leakage-free held-out participants</td>
-<td align="center" width="50%"><img src="assets/figures/fig_leakage_inflation.png?v=3" alt="Leakage inflation"><br><b>Leakage inflation</b> — random split vs held-out participants</td>
+<td width="50%" bgcolor="#0B0B0C">
+<font color="#C6F432"><b>01 · LEAKAGE AUDIT</b></font><br>
+<font color="#FFFFFF">One pipeline. Two evaluation regimes. The protocol gap is visible.</font>
+</td>
+<td width="50%" bgcolor="#0B0B0C">
+<font color="#C6F432"><b>02 · ADVANCED ENSEMBLE</b></font><br>
+<font color="#FFFFFF">Tuned XGBoost and soft voting replace and extend the base learner.</font>
+</td>
 </tr>
 <tr>
-<td align="center"><img src="assets/figures/fig_roc.png" alt="ROC curves"><br><b>ROC curves</b> — Advance AUC 0.631 vs base RF 0.518</td>
-<td align="center"><img src="assets/figures/fig_confusion.png" alt="Confusion matrix"><br><b>Confusion matrix</b> — Advance System, held-out test set</td>
+<td bgcolor="#0B0B0C">
+<font color="#C6F432"><b>03 · MULTIMODAL FEATURES</b></font><br>
+<font color="#FFFFFF">EDA, temperature, and person-relative deltas improve transfer.</font>
+</td>
+<td bgcolor="#0B0B0C">
+<font color="#C6F432"><b>04 · DEPLOYABLE LOGIC</b></font><br>
+<font color="#FFFFFF">Causal smoothing and out-of-fold threshold selection.</font>
+</td>
 </tr>
 <tr>
-<td align="center" colspan="2"><img src="assets/figures/fig_ablation.png?v=3" alt="Signal ablation" width="70%"><br><b>Signal ablation</b> — added signals raise F1/ROC-AUC as recall rises</td>
+<td bgcolor="#0B0B0C">
+<font color="#C6F432"><b>05 · TWO PRODUCTION UIS</b></font><br>
+<font color="#FFFFFF">Streamlit and Dash interfaces plus printable clinical reports.</font>
+</td>
+<td bgcolor="#0B0B0C">
+<font color="#C6F432"><b>06 · FULL REPRODUCIBILITY</b></font><br>
+<font color="#FFFFFF">Notebooks, scripts, CSVs, PDFs, and evidence figures included.</font>
+</td>
 </tr>
 </table>
 
-📄 Full reports: [`reports/`](reports/) — Base vs Advance comparison and the
-detailed advanced research report (Colab-generated PDFs).
+---
 
-<div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
-
-## 🎬 Watch the explainer
-
-> 🔊 Players start muted — tap unmute for the voiceover. If a player is slow on mobile, use the download links below.
-
-**🇬🇧 English version (3:01)**
-
-https://github.com/user-attachments/assets/6eaf732d-6786-4993-bb5f-4da6a4696580
-
-**🇵🇰 Urdu + English voiceover version (3:07)** — Urdu explanation, English numbers and technical terms
-
-https://github.com/user-attachments/assets/56e9f541-51d8-4750-8769-e5ec0fb3d279
-
-Download: [English MP4](assets/NeuroPulse-Research-Sketchbook-Explainer.mp4) · [Urdu+English MP4](assets/NeuroPulse-Explainer-Urdu-English.mp4) — a hand-sketched animated walkthrough by Muhammad Ayan Ali: the base paper's 97% claim, the leakage audit (+16.24 points of pure protocol inflation), our upgrades, ablation proof, head-to-head comparison on 11 unseen participants, and the complete two-agent system. Start here if you want to understand the project before reading the code.
-
-## 📓 Notebook — anyone can run it
-
-<picture><source media="(max-width: 640px)" srcset="assets/notebook-mobile.svg"><img alt="Notebook — anyone can run it" src="assets/notebook-v1.svg" width="100%"></picture>
-
-The complete research notebook is included in this repository and runs
-end-to-end on **free Google Colab** — no setup, no paid GPU, no local
-installation. Students, researchers and reviewers can open it, press
-**Runtime → Run all**, and reproduce every number, figure and PDF report
-in this project.
+## Live application
 
 <div align="center">
 
-[![Open in Colab](https://img.shields.io/badge/▶_Open_Notebook_in-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Ayyano/neuropulse-stress-monitor/blob/main/experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb)
-[![Download Notebook](https://img.shields.io/badge/⬇_Download-.ipynb-1D4A36?style=for-the-badge)](experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb)
+[![Launch NeuroPulse](https://img.shields.io/badge/LAUNCH-NEUROPULSE-C6F432?style=for-the-badge&logo=streamlit&logoColor=0B0B0C)](https://neuropulse-stress-monitorg.streamlit.app)
 
 </div>
 
-![Pick your notebook](assets/notebooks-v1.svg)
+- **Patient Q&A & clinical PDF** — guided assessment and printable summary
+- **CSV session scoring** — score a session with the trained ensemble
+- **Held-out benchmarks** — leakage-free metrics and participant lists
 
-| Notebook | What it does |
-|---|---|
-| [`NeuroPulse_Complete_Advance_System.ipynb`](experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb) | Full pipeline: dataset → base system → leakage-prone vs leakage-free → proposed ensemble → Advance System → comparison table + both PDF reports (executed outputs retained) |
-| [`NeuroPulse_Leakage_vs_LeakageFree_Lightweight.ipynb`](experiments/notebooks/NeuroPulse_Leakage_vs_LeakageFree_Lightweight.ipynb) | Lightweight leakage study that finishes comfortably on free Colab |
+> The deployed app serves the proposed HR/RR system. The multimodal Advance
+> System is evaluated in the notebooks and research reports.
 
-> [!TIP]
-> Using **NotebookLM** or another AI study tool? Download the notebook and
-> the PDF reports from [`reports/`](reports/) and upload them as sources —
-> the methodology, results and limitations are all documented for citation.
+---
 
+## Evidence
 
-## Quick start
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="assets/figures/fig_base_vs_advance.png" alt="Base vs Advance comparison" width="100%">
+<br><b>Base vs Advance</b>
+</td>
+<td align="center" width="50%">
+<img src="assets/figures/fig_leakage_inflation.png?v=3" alt="Leakage inflation" width="100%">
+<br><b>Leakage inflation</b>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="assets/figures/fig_roc.png" alt="ROC curves" width="100%">
+<br><b>ROC curves</b>
+</td>
+<td align="center" width="50%">
+<img src="assets/figures/fig_confusion.png" alt="Confusion matrix" width="100%">
+<br><b>Confusion matrix</b>
+</td>
+</tr>
+</table>
 
-### Run the live app locally
+Detailed reports are available in [`reports/`](reports/).
+
+---
+
+## Run it
+
+### Quick start
 
 ```bash
-git clone https://github.com/Ayyano/neuropulse-stress-monitor.git
-cd neuropulse-stress-monitor
+git clone https://github.com/umarnasir123/stress-monitoring-system.git
+cd stress-monitoring-system
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-### Reproduce every number (free Colab)
+### Reproduce every number
 
-Open the complete notebook and **Run all** — dataset download, base system,
-leakage-prone vs leakage-free evaluation, proposed ensemble, Advance System,
-comparison table and both PDF reports, end to end:
+Open the complete notebook in Google Colab, then select
+**Runtime → Run all**:
 
-**[▶ NeuroPulse_Complete_Advance_System.ipynb](experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb)**
+**[NeuroPulse Complete Advance System](experiments/notebooks/NeuroPulse_Complete_Advance_System.ipynb)**
 
-Or run the script version:
+Or run the script:
 
 ```bash
 pip install -r experiments/requirements.txt
 python experiments/neuropulse_complete_advance_system.py
 ```
 
-Details and expected outputs: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md)
+See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for expected outputs.
+
+---
+
+## Documentation
+
+| Document | Purpose |
+|:--|:--|
+| [`METHODOLOGY.md`](docs/METHODOLOGY.md) | Systems, features, splits, leakage controls, thresholds |
+| [`RESULTS.md`](docs/RESULTS.md) | Full metric tables across evaluation regimes |
+| [`REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) | Exact rerun instructions and outputs |
+| [`ETHICS_AND_LIMITATIONS.md`](docs/ETHICS_AND_LIMITATIONS.md) | Scope, calibration, and limitations |
+| [`DEPLOYMENT.md`](docs/DEPLOYMENT.md) | Streamlit deployment configuration |
+
+---
 
 ## Repository structure
 
-<div align="center">
-<img src="assets/repo-map-v3.svg" alt="Repository map — where everything lives" width="100%">
-</div>
-
-<details>
-<summary><b>File tree (text version)</b></summary>
-
 ```text
-neuropulse-stress-monitor/
-├── app.py                  # Streamlit live app (entrypoint)
-├── app/                    # Dash clinical UI (base-paper stack)
+stress-monitoring-system/
+├── app.py                  # Streamlit application
+├── app/                    # Dash clinical interface
 ├── experiments/
-│   ├── notebooks/          # Colab notebooks (executed, outputs retained)
+│   ├── notebooks/          # Executed Colab notebooks
 │   ├── neuropulse_complete_advance_system.py
 │   └── real_dataset_pipeline.py
-├── results/                # Raw result CSVs — every headline number
-├── reports/                # Colab-generated PDF reports
-├── assets/                 # Banner, results chart, evidence figures
-├── docs/                   # Methodology · Results · Reproducibility · Ethics · Deployment
-├── data/                   # Dataset download instructions (not redistributed)
+├── results/                # Raw experiment CSVs
+├── reports/                # Research PDF reports
+├── assets/                 # Figures and README visual assets
+├── docs/                   # Methodology and evaluation notes
+├── data/                   # Dataset download instructions
 ├── CITATION.cff
 └── LICENSE
 ```
 
-</details>
-
-## Documentation
-
-| Document | Contents |
-|---|---|
-| [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) | Systems, features, splits, leakage controls, threshold selection |
-| [`docs/RESULTS.md`](docs/RESULTS.md) | Full metric tables for all three regimes |
-| [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) | Exact rerun instructions and expected outputs |
-| [`docs/ETHICS_AND_LIMITATIONS.md`](docs/ETHICS_AND_LIMITATIONS.md) | Calibration disclosure, single-split limits, non-diagnosis scope |
-| [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | Streamlit deployment configuration |
+---
 
 ## Roadmap
 
-<div align="center">
-<img src="assets/roadmap-v3.svg" alt="NeuroPulse roadmap — four milestones" width="100%">
-</div>
-
 - [ ] Multi-seed participant splits with confidence intervals
-- [ ] Serve the multimodal Advance System in the live app
-- [ ] On-device / wearable streaming inference
+- [ ] Multimodal Advance System in the live app
+- [ ] On-device and wearable streaming inference
 - [ ] External validation on an independent cohort
 
-<div align="center"><img src="assets/divider-v2.svg" alt="" width="100%"></div>
+---
 
 ## Citation
-
-<div align="center">
-<img src="assets/citation-v5.svg" alt="How to cite — base paper, dataset and this repository" width="100%">
-</div>
-
-If you use this work, please cite the base paper, the dataset, and this repository:
 
 ```bibtex
 @article{iqbal2026agentic,
   title   = {Agentic AI System for Stress Monitoring: A Multi-agent Healthcare Crew},
   author  = {Iqbal, Curry and Ullah},
   journal = {International Journal of Computational Intelligence Systems},
-  volume  = {19},
-  pages   = {95},
   year    = {2026},
   doi     = {10.1007/s44196-026-01215-0}
 }
 
-@article{iqbal2022stresspredict,
-  title   = {Stress-Predict Dataset},
-  journal = {Sensors},
-  volume  = {22},
-  pages   = {8135},
-  year    = {2022},
-  doi     = {10.3390/s22218135}
-}
 @software{neuropulse2026,
   title   = {NeuroPulse: Leakage-Aware Agentic AI Stress Monitoring},
-  author  = {MUHAMMAD AYAN ALI and UMAR NASIR},
+  author  = {Muhammad Ayan Ali and Umar Nasir},
   year    = {2026},
-  url     = {https://github.com/Ayyano/neuropulse-stress-monitor}
+  url     = {https://github.com/umarnasir123/stress-monitoring-system}
 }
 ```
 
-Repository citation metadata: [`CITATION.cff`](CITATION.cff)
+Repository metadata: [`CITATION.cff`](CITATION.cff)
+
+---
 
 ## Authors
 
-| | |
-|---|---|
-| **Mr Muhammad Ayan Ali** | **Lead Contributor** — proposed ensemble, Advance System, applications, evaluation |
-| **Umar Nasir** | Co-contributor — proposed ensemble, Advance System, applications |
+| Contributor | Role |
+|:--|:--|
+| **Muhammad Ayan Ali** | Lead contributor — ensemble, Advance System, applications, evaluation |
+| **Umar Nasir** | Co-contributor — ensemble, Advance System, applications |
 | **Prof. Didar Hussain** | Supervisor |
+
+---
 
 ## Disclaimer
 
-<div align="center">
-<img src="assets/disclaimer-v3.svg" alt="Disclaimer — research prototype, not a medical device" width="100%">
-</div>
+> NeuroPulse is a research prototype for academic study and personal wellness
+> awareness. It is **not a medical device** and does **not provide a medical
+> diagnosis**. Consult a qualified clinician for health concerns.
 
-NeuroPulse is a research prototype for academic study and personal wellness
-awareness. It is **not a medical device and does not provide a medical
-diagnosis**. Stress estimates are probabilistic model outputs; consult a
-qualified clinician for health concerns. See
-[`docs/ETHICS_AND_LIMITATIONS.md`](docs/ETHICS_AND_LIMITATIONS.md).
+See [`docs/ETHICS_AND_LIMITATIONS.md`](docs/ETHICS_AND_LIMITATIONS.md).
 
 ## License
 
-Released under the [MIT License](LICENSE). The Stress-Predict dataset and the
-base paper remain under their original licences and are linked, not
-redistributed.
+Released under the [MIT License](LICENSE).
 
 <div align="center">
-
-<img src="assets/footer-v3.svg" alt="NeuroPulse — measured honestly, built to generalise" width="100%">
 <br>
-<sub>Lead Contributor: Mr Muhammad Ayan Ali · Co-contributor: Umar Nasir · Supervisor: Prof. Didar Hussain</sub>
-
+<font color="#0B0B0C"><b>MEASURED HONESTLY · BUILT TO GENERALISE</b></font>
+<br><br>
 </div>
