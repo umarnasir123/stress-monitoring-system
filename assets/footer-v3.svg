@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170">
 <defs>
-<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#06150E"/><stop offset="0.35" stop-color="#0D2E20"/><stop offset="0.62" stop-color="#1E6B45"/><stop offset="1" stop-color="#06150E"/></linearGradient>
-<linearGradient id="goldline" x1="0" x2="1"><stop offset="0" stop-color="#2EE59D" stop-opacity="0"/><stop offset="0.5" stop-color="#E9C46A"/><stop offset="1" stop-color="#2EE59D" stop-opacity="0"/></linearGradient>
-<filter id="fglow" x="-10%" y="-80%" width="120%" height="260%"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#2EE59D" flood-opacity="0.75"/></filter>
-<filter id="tshadow" x="-10%" y="-40%" width="120%" height="180%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.45"/></filter>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#07182B"/><stop offset="0.35" stop-color="#0B2239"/><stop offset="0.62" stop-color="#102A43"/><stop offset="1" stop-color="#07182B"/></linearGradient>
+<linearGradient id="goldline" x1="0" x2="1"><stop offset="0" stop-color="#1E4A73" stop-opacity="0"/><stop offset="0.5" stop-color="#FFA99B"/><stop offset="1" stop-color="#1E4A73" stop-opacity="0"/></linearGradient>
+<filter id="fglow" x="-10%" y="-80%" width="120%" height="260%"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#1E4A73" flood-opacity="0.75"/></filter>
+<filter id="tshadow" x="-10%" y="-40%" width="120%" height="180%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#07182B" flood-opacity="0.45"/></filter>
 </defs>
-<path d="M0,78 C220,28 420,128 640,78 C860,28 1060,128 1280,78 L1280,170 L0,170 Z" fill="#2EE59D" fill-opacity="0.14">
+<path d="M0,78 C220,28 420,128 640,78 C860,28 1060,128 1280,78 L1280,170 L0,170 Z" fill="#1E4A73" fill-opacity="0.14">
 <animate attributeName="d" values="M0,78 C220,28 420,128 640,78 C860,28 1060,128 1280,78 L1280,170 L0,170 Z;M0,62 C220,118 420,22 640,68 C860,118 1060,22 1280,62 L1280,170 L0,170 Z;M0,78 C220,28 420,128 640,78 C860,28 1060,128 1280,78 L1280,170 L0,170 Z" dur="9s" repeatCount="indefinite"/></path>
-<path d="M0,92 C220,48 420,140 640,92 C860,48 1060,140 1280,92 L1280,170 L0,170 Z" fill="#E9C46A" fill-opacity="0.10">
+<path d="M0,92 C220,48 420,140 640,92 C860,48 1060,140 1280,92 L1280,170 L0,170 Z" fill="#FFA99B" fill-opacity="0.10">
 <animate attributeName="d" values="M0,92 C220,48 420,140 640,92 C860,48 1060,140 1280,92 L1280,170 L0,170 Z;M0,80 C220,132 420,40 640,84 C860,132 1060,40 1280,80 L1280,170 L0,170 Z;M0,92 C220,48 420,140 640,92 C860,48 1060,140 1280,92 L1280,170 L0,170 Z" dur="11s" repeatCount="indefinite"/></path>
 <path d="M0,60 C220,10 420,110 640,60 C860,10 1060,110 1280,60 L1280,170 L0,170 Z" fill="url(#g)">
 <animate attributeName="d" values="M0,60 C220,10 420,110 640,60 C860,10 1060,110 1280,60 L1280,170 L0,170 Z;M0,45 C220,100 420,5 640,50 C860,100 1060,5 1280,45 L1280,170 L0,170 Z;M0,60 C220,10 420,110 640,60 C860,10 1060,110 1280,60 L1280,170 L0,170 Z" dur="7s" repeatCount="indefinite"/></path>
-<g fill="none" stroke="#2EE59D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#fglow)">
+<g fill="none" stroke="#1E4A73" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#fglow)">
 <polyline points="56,82 104,82 118,64 134,98 146,76 154,82 196,82" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;0;0;190" keyTimes="0;0.4;0.9;1" dur="6s" repeatCount="indefinite"/></polyline>
 <polyline points="1084,82 1126,82 1134,76 1146,98 1162,64 1176,82 1224,82" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;0;0;190" keyTimes="0;0.4;0.9;1" dur="6s" begin="1.2s" repeatCount="indefinite"/></polyline>
 </g>
-<g fill="#E9C46A"><circle cx="240" cy="52" r="2.4" opacity="0.8"/><circle cx="1040" cy="46" r="2.4" opacity="0.8"/><circle cx="640" cy="34" r="2.8" opacity="0.9"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/></circle></g>
-<rect x="340" y="152" width="600" height="3" rx="1.5" fill="url(#goldline)"/><text x="640" y="102" filter="url(#tshadow)" text-anchor="middle" font-family="Segoe UI, Arial" font-size="22" font-weight="800" fill="#FFFFFF">NeuroPulse — measured honestly, built to generalise.</text>
-<text x="640" y="134" filter="url(#tshadow)" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="600" fill="#E9C46A">Lead Contributor: Mr Muhammad Ayan Ali · Co-contributor: Umar Nasir · Supervisor: Prof. Didar Hussain</text>
+<g fill="#FFA99B"><circle cx="240" cy="52" r="2.4" opacity="0.8"/><circle cx="1040" cy="46" r="2.4" opacity="0.8"/><circle cx="640" cy="34" r="2.8" opacity="0.9"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/></circle></g>
+<rect x="340" y="152" width="600" height="3" rx="1.5" fill="url(#goldline)"/><text x="640" y="102" filter="url(#tshadow)" text-anchor="middle" font-family="Segoe UI, Arial" font-size="22" font-weight="800" fill="#FFF8EC">NeuroPulse — measured honestly, built to generalise.</text>
+<text x="640" y="134" filter="url(#tshadow)" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="600" fill="#FFA99B">Umar Nasir (@umarnasir123) · Lead: Mr Muhammad Ayan Ali · Supervisor: Prof. Didar Hussain</text>
 </svg>

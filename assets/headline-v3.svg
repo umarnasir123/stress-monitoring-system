@@ -1,52 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-label="NeuroPulse headline results illustrated"><defs><filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#173B2A" flood-opacity="0.16"/></filter><linearGradient id="cardg0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8FCFA"/><stop offset="1" stop-color="#EAF6F1"/></linearGradient><linearGradient id="cardg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9F9FE"/><stop offset="1" stop-color="#EFEDFC"/></linearGradient><linearGradient id="cardg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBF1"/><stop offset="1" stop-color="#FFF3D6"/></linearGradient><linearGradient id="cardg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDFBF4"/><stop offset="1" stop-color="#F1F6EE"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-label="NeuroPulse headline results illustrated"><defs><filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0B2239" flood-opacity="0.16"/></filter><linearGradient id="cardg0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#FFF8EC"/></linearGradient><linearGradient id="cardg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#FFF8EC"/></linearGradient><linearGradient id="cardg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#FFE3D9"/></linearGradient><linearGradient id="cardg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#FFF8EC"/></linearGradient></defs>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#FFF8EC"/></linearGradient></defs>
 <rect width="1280" height="800" rx="26" fill="url(#bg)"/>
-<text x="640" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="31" font-weight="800" fill="#173B2A">Headline Results — Three Regimes, Never Mixed</text>
-<text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="500" fill="#5E7A6B">The same system looks very different depending on who is in the test set. That gap is the story.</text>
-<rect x="56" y="112" width="376" height="216" rx="22" fill="url(#cardg2)" stroke="#C9930A" filter="url(#cardShadow)" stroke-width="3"/><rect x="212" y="126" width="64" height="6" rx="3" fill="#C9930A" opacity="0.9"/><rect x="209.0" y="310.0" width="70" height="8" rx="4" fill="#C9930A" opacity="0.18"/><rect x="209.0" y="310.0" width="46" height="8" rx="4" fill="#C9930A" opacity="0.85"><animate attributeName="width" values="18;58;46" dur="4s" repeatCount="indefinite"/></rect>
-<text x="244" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#C9930A">⭐ LEAKAGE-FREE</text>
-<text x="244" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="58" font-weight="800" fill="#173B2A">64.17%</text>
-<text x="244" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="700" fill="#41624F">Advance System accuracy</text>
-<text x="244" y="276" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="500" fill="#5E7A6B">11 unseen participants</text>
-<text x="244" y="306" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#C9930A">F1 0.452 · AUC 0.631</text>
-<circle cx="396" cy="140" r="17" fill="#E9C46A"><animate attributeName="r" values="15;19;15" dur="1.8s" repeatCount="indefinite"/></circle>
-<text x="396" y="147" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#FFFFFF">★</text>
-<rect x="464" y="112" width="376" height="216" rx="22" fill="url(#cardg0)" stroke="#2A9D8F" filter="url(#cardShadow)" stroke-width="3"/><rect x="620" y="126" width="64" height="6" rx="3" fill="#2A9D8F" opacity="0.9"/><rect x="617.0" y="310.0" width="70" height="8" rx="4" fill="#2A9D8F" opacity="0.18"/><rect x="617.0" y="310.0" width="46" height="8" rx="4" fill="#2A9D8F" opacity="0.85"><animate attributeName="width" values="18;58;46" dur="4s" repeatCount="indefinite"/></rect>
-<text x="652" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#2A9D8F">PAPER-STYLE</text>
-<text x="652" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="58" font-weight="800" fill="#173B2A">74.20%</text>
-<text x="652" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="700" fill="#41624F">Proposed Soft Voting</text>
-<text x="652" y="276" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="500" fill="#5E7A6B">seen participants, random split</text>
-<text x="652" y="306" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#2A9D8F">F1 0.488 · AUC 0.773</text>
-<rect x="872" y="112" width="376" height="216" rx="22" fill="url(#cardg1)" stroke="#7B6FD6" filter="url(#cardShadow)" stroke-width="3"/><rect x="1028" y="126" width="64" height="6" rx="3" fill="#7B6FD6" opacity="0.9"/><rect x="1025.0" y="310.0" width="70" height="8" rx="4" fill="#7B6FD6" opacity="0.18"/><rect x="1025.0" y="310.0" width="46" height="8" rx="4" fill="#7B6FD6" opacity="0.85"><animate attributeName="width" values="18;58;46" dur="4s" repeatCount="indefinite"/></rect>
-<text x="1060" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#7B6FD6">PERSONALISED</text>
-<text x="1060" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="58" font-weight="800" fill="#173B2A">92.10%</text>
-<text x="1060" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="700" fill="#41624F">Random Forest (mean)</text>
-<text x="1060" y="276" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="500" fill="#5E7A6B">within-participant</text>
-<text x="1060" y="306" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#7B6FD6">F1 0.877 · AUC 0.970</text>
+<text x="640" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="31" font-weight="800" fill="#0B2239">Headline Results — Three Regimes, Never Mixed</text>
+<text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="500" fill="#163A5F">The same system looks very different depending on who is in the test set. That gap is the story.</text>
+<rect x="56" y="112" width="376" height="216" rx="22" fill="url(#cardg2)" stroke="#FF6F61" filter="url(#cardShadow)" stroke-width="3"/><rect x="212" y="126" width="64" height="6" rx="3" fill="#FF6F61" opacity="0.9"/><rect x="209.0" y="310.0" width="70" height="8" rx="4" fill="#FF6F61" opacity="0.18"/><rect x="209.0" y="310.0" width="46" height="8" rx="4" fill="#FF6F61" opacity="0.85"><animate attributeName="width" values="18;58;46" dur="4s" repeatCount="indefinite"/></rect>
+<text x="244" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FF6F61">⭐ LEAKAGE-FREE</text>
+<text x="244" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="58" font-weight="800" fill="#0B2239">64.17%</text>
+<text x="244" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="700" fill="#163A5F">Advance System accuracy</text>
+<text x="244" y="276" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="500" fill="#163A5F">11 unseen participants</text>
+<text x="244" y="306" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FF6F61">F1 0.452 · AUC 0.631</text>
+<circle cx="396" cy="140" r="17" fill="#FFA99B"><animate attributeName="r" values="15;19;15" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="396" y="147" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#FFF8EC">★</text>
+<rect x="464" y="112" width="376" height="216" rx="22" fill="url(#cardg0)" stroke="#163A5F" filter="url(#cardShadow)" stroke-width="3"/><rect x="620" y="126" width="64" height="6" rx="3" fill="#163A5F" opacity="0.9"/><rect x="617.0" y="310.0" width="70" height="8" rx="4" fill="#163A5F" opacity="0.18"/><rect x="617.0" y="310.0" width="46" height="8" rx="4" fill="#163A5F" opacity="0.85"><animate attributeName="width" values="18;58;46" dur="4s" repeatCount="indefinite"/></rect>
+<text x="652" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#163A5F">PAPER-STYLE</text>
+<text x="652" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="58" font-weight="800" fill="#0B2239">74.20%</text>
+<text x="652" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="700" fill="#163A5F">Proposed Soft Voting</text>
+<text x="652" y="276" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="500" fill="#163A5F">seen participants, random split</text>
+<text x="652" y="306" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#163A5F">F1 0.488 · AUC 0.773</text>
+<rect x="872" y="112" width="376" height="216" rx="22" fill="url(#cardg1)" stroke="#2C5F8A" filter="url(#cardShadow)" stroke-width="3"/><rect x="1028" y="126" width="64" height="6" rx="3" fill="#2C5F8A" opacity="0.9"/><rect x="1025.0" y="310.0" width="70" height="8" rx="4" fill="#2C5F8A" opacity="0.18"/><rect x="1025.0" y="310.0" width="46" height="8" rx="4" fill="#2C5F8A" opacity="0.85"><animate attributeName="width" values="18;58;46" dur="4s" repeatCount="indefinite"/></rect>
+<text x="1060" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#2C5F8A">PERSONALISED</text>
+<text x="1060" y="216" text-anchor="middle" font-family="Segoe UI, Arial" font-size="58" font-weight="800" fill="#0B2239">92.10%</text>
+<text x="1060" y="250" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="700" fill="#163A5F">Random Forest (mean)</text>
+<text x="1060" y="276" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="500" fill="#163A5F">within-participant</text>
+<text x="1060" y="306" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#2C5F8A">F1 0.877 · AUC 0.970</text>
 
-<text x="447" y="204" text-anchor="middle" font-family="Segoe UI, Arial" font-size="24" font-weight="800" fill="#E76F51">↗</text>
+<text x="447" y="204" text-anchor="middle" font-family="Segoe UI, Arial" font-size="24" font-weight="800" fill="#FF8A7A">↗</text>
 
-<text x="855" y="204" text-anchor="middle" font-family="Segoe UI, Arial" font-size="24" font-weight="800" fill="#E76F51">↗</text>
-<text x="640" y="356" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#B23A1D">← harder &amp; honest          easier &amp; inflated →</text>
-<text x="90" y="404" text-anchor="start" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Leakage-free F1 — held-out participants</text>
-<text x="90" y="447" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#41624F">⭐ Advance System</text>
-<rect x="340" y="427" width="620" height="24" rx="12" fill="#E4EFE7"/>
-<rect x="340" y="427" width="509" height="24" rx="12" fill="#C9930A"><animate attributeName="width" values="0;509;509;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
-<text x="972" y="447" text-anchor="start" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#C9930A">0.452</text>
-<text x="90" y="491" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#41624F">Base paper Random Forest</text>
-<rect x="340" y="471" width="620" height="24" rx="12" fill="#E4EFE7"/>
-<rect x="340" y="471" width="388" height="24" rx="12" fill="#7FB69A"><animate attributeName="width" values="0;388;388;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
-<text x="972" y="491" text-anchor="start" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#7FB69A">0.345</text>
-<text x="90" y="535" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#41624F">Proposed Soft Voting</text>
-<rect x="340" y="515" width="620" height="24" rx="12" fill="#E4EFE7"/>
-<rect x="340" y="515" width="329" height="24" rx="12" fill="#2A9D8F"><animate attributeName="width" values="0;329;329;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
-<text x="972" y="535" text-anchor="start" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#2A9D8F">0.292</text>
-<text x="90" y="579" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#41624F">Majority baseline</text>
-<rect x="340" y="559" width="620" height="24" rx="12" fill="#E4EFE7"/>
-<rect x="340" y="559" width="1" height="24" rx="12" fill="#B9C9BE"><animate attributeName="width" values="0;1;1;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
-<text x="972" y="579" text-anchor="start" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#B9C9BE">0.000</text>
-<rect x="90" y="616" width="1100" height="128" rx="20" fill="url(#cardg3)" stroke="#E76F51" filter="url(#cardShadow)" stroke-width="2.5"/><rect x="608" y="630" width="64" height="6" rx="3" fill="#E76F51" opacity="0.9"/><rect x="605.0" y="726.0" width="70" height="8" rx="4" fill="#E76F51" opacity="0.18"/><rect x="605.0" y="726.0" width="46" height="8" rx="4" fill="#E76F51" opacity="0.85"><animate attributeName="width" values="18;58;46" dur="4s" repeatCount="indefinite"/></rect>
-<text x="128" y="656" text-anchor="start" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#B23A1D">⚠ Honest reading</text>
-<text x="128" y="688" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="550" fill="#41624F">Advance beats base-paper RF on every leakage-free metric — yet 64.17% accuracy is below the 66.55%</text>
-<text x="128" y="714" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="550" fill="#41624F">majority baseline, which detects no stress at all (F1 = 0). That is why F1 and ROC-AUC sit next to accuracy.</text>
+<text x="855" y="204" text-anchor="middle" font-family="Segoe UI, Arial" font-size="24" font-weight="800" fill="#FF8A7A">↗</text>
+<text x="640" y="356" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#FF6F61">← harder &amp; honest          easier &amp; inflated →</text>
+<text x="90" y="404" text-anchor="start" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#0B2239">Leakage-free F1 — held-out participants</text>
+<text x="90" y="447" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#163A5F">⭐ Advance System</text>
+<rect x="340" y="427" width="620" height="24" rx="12" fill="#DCE8F2"/>
+<rect x="340" y="427" width="509" height="24" rx="12" fill="#FF6F61"><animate attributeName="width" values="0;509;509;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="972" y="447" text-anchor="start" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#FF6F61">0.452</text>
+<text x="90" y="491" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#163A5F">Base paper Random Forest</text>
+<rect x="340" y="471" width="620" height="24" rx="12" fill="#DCE8F2"/>
+<rect x="340" y="471" width="388" height="24" rx="12" fill="#2C5F8A"><animate attributeName="width" values="0;388;388;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="972" y="491" text-anchor="start" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#2C5F8A">0.345</text>
+<text x="90" y="535" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#163A5F">Proposed Soft Voting</text>
+<rect x="340" y="515" width="620" height="24" rx="12" fill="#DCE8F2"/>
+<rect x="340" y="515" width="329" height="24" rx="12" fill="#163A5F"><animate attributeName="width" values="0;329;329;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="972" y="535" text-anchor="start" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#163A5F">0.292</text>
+<text x="90" y="579" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#163A5F">Majority baseline</text>
+<rect x="340" y="559" width="620" height="24" rx="12" fill="#DCE8F2"/>
+<rect x="340" y="559" width="1" height="24" rx="12" fill="#F0DFC2"><animate attributeName="width" values="0;1;1;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="972" y="579" text-anchor="start" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#F0DFC2">0.000</text>
+<rect x="90" y="616" width="1100" height="128" rx="20" fill="url(#cardg3)" stroke="#FF8A7A" filter="url(#cardShadow)" stroke-width="2.5"/><rect x="608" y="630" width="64" height="6" rx="3" fill="#FF8A7A" opacity="0.9"/><rect x="605.0" y="726.0" width="70" height="8" rx="4" fill="#FF8A7A" opacity="0.18"/><rect x="605.0" y="726.0" width="46" height="8" rx="4" fill="#FF8A7A" opacity="0.85"><animate attributeName="width" values="18;58;46" dur="4s" repeatCount="indefinite"/></rect>
+<text x="128" y="656" text-anchor="start" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#FF6F61">⚠ Honest reading</text>
+<text x="128" y="688" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="550" fill="#163A5F">Advance beats base-paper RF on every leakage-free metric — yet 64.17% accuracy is below the 66.55%</text>
+<text x="128" y="714" text-anchor="start" font-family="Segoe UI, Arial" font-size="16" font-weight="550" fill="#163A5F">majority baseline, which detects no stress at all (F1 = 0). That is why F1 and ROC-AUC sit next to accuracy.</text>
 </svg>

@@ -1,50 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="Disclaimer illustrated">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFEF8"/><stop offset="0.55" stop-color="#F7FAF0"/><stop offset="1" stop-color="#EAF3E6"/></linearGradient>
-<radialGradient id="glowL" cx="0.04" cy="0" r="0.5"><stop offset="0" stop-color="#2A9D8F" stop-opacity="0.16"/><stop offset="1" stop-color="#2A9D8F" stop-opacity="0"/></radialGradient>
-<radialGradient id="glowR" cx="0.96" cy="0" r="0.5"><stop offset="0" stop-color="#E9C46A" stop-opacity="0.20"/><stop offset="1" stop-color="#E9C46A" stop-opacity="0"/></radialGradient>
-<linearGradient id="card1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4FBF7"/><stop offset="1" stop-color="#DFF2E9"/></linearGradient>
-<linearGradient id="card2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7F4"/><stop offset="1" stop-color="#FBE3DC"/></linearGradient>
-<linearGradient id="card3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F7FE"/><stop offset="1" stop-color="#E6E2FA"/></linearGradient>
-<linearGradient id="card4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBF0"/><stop offset="1" stop-color="#FBEBC8"/></linearGradient>
-<linearGradient id="credit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#081B12"/><stop offset="0.5" stop-color="#17573A"/><stop offset="1" stop-color="#081B12"/></linearGradient>
-<filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#173B2A" flood-opacity="0.16"/></filter>
-<filter id="softSm" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#173B2A" flood-opacity="0.22"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="0.55" stop-color="#FFF8EC"/><stop offset="1" stop-color="#DCE8F2"/></linearGradient>
+<radialGradient id="glowL" cx="0.04" cy="0" r="0.5"><stop offset="0" stop-color="#163A5F" stop-opacity="0.16"/><stop offset="1" stop-color="#163A5F" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowR" cx="0.96" cy="0" r="0.5"><stop offset="0" stop-color="#FFA99B" stop-opacity="0.20"/><stop offset="1" stop-color="#FFA99B" stop-opacity="0"/></radialGradient>
+<linearGradient id="card1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#DCE8F2"/></linearGradient>
+<linearGradient id="card2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#FFE3D9"/></linearGradient>
+<linearGradient id="card3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#FFF8EC"/></linearGradient>
+<linearGradient id="card4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#FFE3D9"/></linearGradient>
+<linearGradient id="credit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B2239"/><stop offset="0.5" stop-color="#102A43"/><stop offset="1" stop-color="#0B2239"/></linearGradient>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#0B2239" flood-opacity="0.16"/></filter>
+<filter id="softSm" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0B2239" flood-opacity="0.22"/></filter>
 </defs>
-<rect width="1280" height="560" rx="26" fill="url(#bg)"/><rect width="1280" height="560" rx="26" fill="url(#glowL)"/><rect width="1280" height="560" rx="26" fill="url(#glowR)"/><g fill="none" stroke="#2A9D8F" stroke-opacity="0.20" stroke-width="3"><path d="M96,26 l34,12 v26 c0,24 -15,38 -34,48 c-19,-10 -34,-24 -34,-48 v-26 z"/><path d="M84,66 l9,9 l17,-19" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="none" stroke="#C9930A" stroke-opacity="0.22" stroke-width="3"><path d="M1184,26 l34,12 v26 c0,24 -15,38 -34,48 c-19,-10 -34,-24 -34,-48 v-26 z"/><path d="M1172,66 l9,9 l17,-19" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="640" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="31" font-weight="800" fill="#173B2A">Disclaimer — Please Read</text>
-<text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="500" fill="#5E7A6B">Powerful research tool, honest limits.</text>
-<rect x="56" y="118" width="282" height="238" rx="22" fill="url(#card1)" filter="url(#soft)" stroke="#2A9D8F" stroke-width="2.5"/>
-<circle cx="197" cy="176" r="34" fill="#FFFFFF" filter="url(#softSm)" stroke="#2A9D8F" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="197" y="189" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">🔬</text>
-<text x="197" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#173B2A">Research Prototype</text>
-<text x="197" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">Built for academic study</text>
-<text x="197" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">and wellness awareness</text>
-<rect x="362" y="118" width="282" height="238" rx="22" fill="url(#card2)" filter="url(#soft)" stroke="#E76F51" stroke-width="2.5"/>
-<circle cx="503" cy="176" r="34" fill="#FFFFFF" filter="url(#softSm)" stroke="#E76F51" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="2.6999999999999997s" repeatCount="indefinite"/></circle>
-<text x="503" y="189" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">🚫</text>
-<text x="503" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#173B2A">Not a Medical Device</text>
-<text x="503" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">No diagnosis, no treatment</text>
-<text x="503" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">not a clinician substitute</text>
-<rect x="668" y="118" width="282" height="238" rx="22" fill="url(#card3)" filter="url(#soft)" stroke="#7B6FD6" stroke-width="2.5"/>
-<circle cx="809" cy="176" r="34" fill="#FFFFFF" filter="url(#softSm)" stroke="#7B6FD6" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="3.0s" repeatCount="indefinite"/></circle>
-<text x="809" y="189" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">📊</text>
-<text x="809" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#173B2A">Probabilistic Output</text>
-<text x="809" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">Stress estimates are</text>
-<text x="809" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">model probabilities, not facts</text>
-<rect x="974" y="118" width="282" height="238" rx="22" fill="url(#card4)" filter="url(#soft)" stroke="#C9930A" stroke-width="2.5"/>
-<circle cx="1115" cy="176" r="34" fill="#FFFFFF" filter="url(#softSm)" stroke="#C9930A" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="3.3s" repeatCount="indefinite"/></circle>
-<text x="1115" y="189" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">🩺</text>
-<text x="1115" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#173B2A">See a Clinician</text>
-<text x="1115" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">Health concerns belong</text>
-<text x="1115" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">with a qualified professional</text>
+<rect width="1280" height="560" rx="26" fill="url(#bg)"/><rect width="1280" height="560" rx="26" fill="url(#glowL)"/><rect width="1280" height="560" rx="26" fill="url(#glowR)"/><g fill="none" stroke="#163A5F" stroke-opacity="0.20" stroke-width="3"><path d="M96,26 l34,12 v26 c0,24 -15,38 -34,48 c-19,-10 -34,-24 -34,-48 v-26 z"/><path d="M84,66 l9,9 l17,-19" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="none" stroke="#FF6F61" stroke-opacity="0.22" stroke-width="3"><path d="M1184,26 l34,12 v26 c0,24 -15,38 -34,48 c-19,-10 -34,-24 -34,-48 v-26 z"/><path d="M1172,66 l9,9 l17,-19" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="640" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="31" font-weight="800" fill="#0B2239">Disclaimer — Please Read</text>
+<text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="500" fill="#163A5F">Powerful research tool, honest limits.</text>
+<rect x="56" y="118" width="282" height="238" rx="22" fill="url(#card1)" filter="url(#soft)" stroke="#163A5F" stroke-width="2.5"/>
+<circle cx="197" cy="176" r="34" fill="#FFF8EC" filter="url(#softSm)" stroke="#163A5F" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="197" y="189" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#0B2239">🔬</text>
+<text x="197" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#0B2239">Research Prototype</text>
+<text x="197" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#163A5F">Built for academic study</text>
+<text x="197" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#163A5F">and wellness awareness</text>
+<rect x="362" y="118" width="282" height="238" rx="22" fill="url(#card2)" filter="url(#soft)" stroke="#FF8A7A" stroke-width="2.5"/>
+<circle cx="503" cy="176" r="34" fill="#FFF8EC" filter="url(#softSm)" stroke="#FF8A7A" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="2.6999999999999997s" repeatCount="indefinite"/></circle>
+<text x="503" y="189" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#0B2239">🚫</text>
+<text x="503" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#0B2239">Not a Medical Device</text>
+<text x="503" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#163A5F">No diagnosis, no treatment</text>
+<text x="503" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#163A5F">not a clinician substitute</text>
+<rect x="668" y="118" width="282" height="238" rx="22" fill="url(#card3)" filter="url(#soft)" stroke="#2C5F8A" stroke-width="2.5"/>
+<circle cx="809" cy="176" r="34" fill="#FFF8EC" filter="url(#softSm)" stroke="#2C5F8A" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="3.0s" repeatCount="indefinite"/></circle>
+<text x="809" y="189" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#0B2239">📊</text>
+<text x="809" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#0B2239">Probabilistic Output</text>
+<text x="809" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#163A5F">Stress estimates are</text>
+<text x="809" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#163A5F">model probabilities, not facts</text>
+<rect x="974" y="118" width="282" height="238" rx="22" fill="url(#card4)" filter="url(#soft)" stroke="#FF6F61" stroke-width="2.5"/>
+<circle cx="1115" cy="176" r="34" fill="#FFF8EC" filter="url(#softSm)" stroke="#FF6F61" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="3.3s" repeatCount="indefinite"/></circle>
+<text x="1115" y="189" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#0B2239">🩺</text>
+<text x="1115" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#0B2239">See a Clinician</text>
+<text x="1115" y="278" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#163A5F">Health concerns belong</text>
+<text x="1115" y="304" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#163A5F">with a qualified professional</text>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-<polyline points="137,338 165,338 178,322 192,346 204,330 212,338 257,338" stroke="#2A9D8F" stroke-width="3.5"/>
-<g stroke="#E76F51" stroke-width="3"><path d="M503,316 l20,7 v15 c0,14 -9,22 -20,28 c-11,-6 -20,-14 -20,-28 v-15 z"/><line x1="488" y1="322" x2="518" y2="358"/></g>
-<path d="M749,346 C779,346 789,318 809,318 C829,318 839,346 869,346" stroke="#7B6FD6" stroke-width="3.5"/><line x1="749" y1="346" x2="869" y2="346" stroke="#7B6FD6" stroke-opacity="0.4" stroke-width="2.5"/>
-<polyline points="1055,338 1085,338 1098,320 1112,350 1124,330 1132,338 1175,338" stroke="#C9930A" stroke-width="3.5"/>
-</g><rect x="240" y="392" width="800" height="92" rx="20" fill="url(#credit)" stroke="#E9C46A" stroke-opacity="0.55" stroke-width="1.5" filter="url(#soft)"/><g fill="none" stroke="#2EE59D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"><polyline points="268,438 292,438 302,424 314,450 324,438 344,438"/><polyline points="936,438 956,438 966,424 978,450 988,438 1012,438"/></g>
-<text x="640" y="432" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#E9C46A">Lead Contributor: Mr Muhammad Ayan Ali</text>
-<text x="640" y="462" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="600" fill="#BFE3D2">Co-contributor: Umar Nasir · Supervisor: Prof. Didar Hussain</text>
-<text x="640" y="528" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="600" fill="#41624F">Full ethics and limitations: docs/ETHICS_AND_LIMITATIONS.md</text>
+<polyline points="137,338 165,338 178,322 192,346 204,330 212,338 257,338" stroke="#163A5F" stroke-width="3.5"/>
+<g stroke="#FF8A7A" stroke-width="3"><path d="M503,316 l20,7 v15 c0,14 -9,22 -20,28 c-11,-6 -20,-14 -20,-28 v-15 z"/><line x1="488" y1="322" x2="518" y2="358"/></g>
+<path d="M749,346 C779,346 789,318 809,318 C829,318 839,346 869,346" stroke="#2C5F8A" stroke-width="3.5"/><line x1="749" y1="346" x2="869" y2="346" stroke="#2C5F8A" stroke-opacity="0.4" stroke-width="2.5"/>
+<polyline points="1055,338 1085,338 1098,320 1112,350 1124,330 1132,338 1175,338" stroke="#FF6F61" stroke-width="3.5"/>
+</g><rect x="240" y="392" width="800" height="92" rx="20" fill="url(#credit)" stroke="#FFA99B" stroke-opacity="0.55" stroke-width="1.5" filter="url(#soft)"/><g fill="none" stroke="#1E4A73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"><polyline points="268,438 292,438 302,424 314,450 324,438 344,438"/><polyline points="936,438 956,438 966,424 978,450 988,438 1012,438"/></g>
+<text x="640" y="432" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#FFA99B">Umar Nasir · @umarnasir123</text>
+<text x="640" y="462" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="600" fill="#7FA3C0">Lead Contributor: Mr Muhammad Ayan Ali · Supervisor: Prof. Didar Hussain</text>
+<text x="640" y="528" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="600" fill="#163A5F">Full ethics and limitations: docs/ETHICS_AND_LIMITATIONS.md</text>
 </svg>

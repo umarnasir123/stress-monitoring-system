@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620">
-<rect width="720" height="620" rx="26" fill="#0D2E20"/>
-<text x="44" y="66" font-family="Segoe UI, Arial" font-size="34" font-weight="800" fill="#FFFFFF">Leakage-Free ROC-AUC</text>
-<text x="44" y="102" font-family="Segoe UI, Arial" font-size="18" fill="#9CC9B2">Held-out participants · 0.500 = chance</text>
-<text x="44" y="174" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#FFFFFF">Advance</text><text x="676" y="176" text-anchor="end" font-family="Segoe UI, Arial" font-size="28" font-weight="800" fill="#E9C46A">0.631</text>
-<rect x="44" y="192" width="560" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.10"/><rect x="44" y="192" height="30" rx="15" fill="#E9C46A"><animate attributeName="width" values="0;471" dur="1.6s" begin="0.0s" fill="freeze"/></rect>
-<text x="44" y="286" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#FFFFFF">Proposed</text><text x="676" y="288" text-anchor="end" font-family="Segoe UI, Arial" font-size="28" font-weight="800" fill="#2EE59D">0.527</text>
-<rect x="44" y="304" width="560" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.10"/><rect x="44" y="304" height="30" rx="15" fill="#2EE59D"><animate attributeName="width" values="0;393" dur="1.6s" begin="0.15s" fill="freeze"/></rect>
-<text x="44" y="398" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#FFFFFF">Base RF</text><text x="676" y="400" text-anchor="end" font-family="Segoe UI, Arial" font-size="28" font-weight="800" fill="#A9DFC2">0.518</text>
-<rect x="44" y="416" width="560" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.10"/><rect x="44" y="416" height="30" rx="15" fill="#A9DFC2"><animate attributeName="width" values="0;386" dur="1.6s" begin="0.3s" fill="freeze"/></rect>
-<text x="44" y="510" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#FFFFFF">Chance</text><text x="676" y="512" text-anchor="end" font-family="Segoe UI, Arial" font-size="28" font-weight="800" fill="#8AA695">0.500</text>
-<rect x="44" y="528" width="560" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.10"/><rect x="44" y="528" height="30" rx="15" fill="#8AA695"><animate attributeName="width" values="0;373" dur="1.6s" begin="0.44999999999999996s" fill="freeze"/></rect>
+<rect width="720" height="620" rx="26" fill="#0B2239"/>
+<text x="44" y="66" font-family="Segoe UI, Arial" font-size="34" font-weight="800" fill="#FFF8EC">Leakage-Free ROC-AUC</text>
+<text x="44" y="102" font-family="Segoe UI, Arial" font-size="18" fill="#4A7CA5">Held-out participants · 0.500 = chance</text>
+<text x="44" y="174" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#FFF8EC">Advance</text><text x="676" y="176" text-anchor="end" font-family="Segoe UI, Arial" font-size="28" font-weight="800" fill="#FFA99B">0.631</text>
+<rect x="44" y="192" width="560" height="30" rx="15" fill="#FFF8EC" fill-opacity="0.10"/><rect x="44" y="192" height="30" rx="15" fill="#FFA99B"><animate attributeName="width" values="0;471" dur="1.6s" begin="0.0s" fill="freeze"/></rect>
+<text x="44" y="286" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#FFF8EC">Proposed</text><text x="676" y="288" text-anchor="end" font-family="Segoe UI, Arial" font-size="28" font-weight="800" fill="#1E4A73">0.527</text>
+<rect x="44" y="304" width="560" height="30" rx="15" fill="#FFF8EC" fill-opacity="0.10"/><rect x="44" y="304" height="30" rx="15" fill="#1E4A73"><animate attributeName="width" values="0;393" dur="1.6s" begin="0.15s" fill="freeze"/></rect>
+<text x="44" y="398" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#FFF8EC">Base RF</text><text x="676" y="400" text-anchor="end" font-family="Segoe UI, Arial" font-size="28" font-weight="800" fill="#4A7CA5">0.518</text>
+<rect x="44" y="416" width="560" height="30" rx="15" fill="#FFF8EC" fill-opacity="0.10"/><rect x="44" y="416" height="30" rx="15" fill="#4A7CA5"><animate attributeName="width" values="0;386" dur="1.6s" begin="0.3s" fill="freeze"/></rect>
+<text x="44" y="510" font-family="Segoe UI, Arial" font-size="24" font-weight="700" fill="#FFF8EC">Chance</text><text x="676" y="512" text-anchor="end" font-family="Segoe UI, Arial" font-size="28" font-weight="800" fill="#1E4A73">0.500</text>
+<rect x="44" y="528" width="560" height="30" rx="15" fill="#FFF8EC" fill-opacity="0.10"/><rect x="44" y="528" height="30" rx="15" fill="#1E4A73"><animate attributeName="width" values="0;373" dur="1.6s" begin="0.44999999999999996s" fill="freeze"/></rect>
 </svg>
