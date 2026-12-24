@@ -6,7 +6,7 @@
 
 ### A two-agent AI system for physiological stress monitoring — reproduced, audited for data leakage, and advanced.
 
-** Contributors: Mr Muhammad Ayan Ali** &nbsp;·&nbsp; & Umar Nasir
+ Contributors: Mr Muhammad Ayan Ali &nbsp;·&nbsp; & Umar Nasir
 <br>
 Supervisor: **Prof. Didar Hussain**
 
