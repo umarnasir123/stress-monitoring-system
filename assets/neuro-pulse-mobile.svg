@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" rx="24" fill="#0B0B0C"/>
+  <rect x="1" y="1" width="638" height="418" rx="23" fill="none" stroke="#C6F432" stroke-opacity=".32" stroke-width="2"/>
+  <g opacity=".12" stroke="#FFFFFF"><path d="M0 70H640M0 140H640M0 210H640M0 280H640M0 350H640"/><path d="M80 0V420M160 0V420M240 0V420M320 0V420M400 0V420M480 0V420M560 0V420"/></g>
+  <rect x="48" y="44" width="170" height="32" rx="16" fill="#C6F432"/>
+  <text x="133" y="65" text-anchor="middle" fill="#0B0B0C" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">AGENTIC AI / 2026</text>
+  <text x="48" y="168" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="-3">NEURO<tspan fill="#C6F432">PULSE</tspan></text>
+  <text x="52" y="214" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="21">Leakage-aware stress monitoring</text>
+  <rect x="52" y="252" width="536" height="2" fill="#C6F432"/>
+  <path d="M52 320h60l22-38 28 76 34-112 36 74h100l18-28 28 62h210"
+    fill="none" stroke="#C6F432" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="52" y="382" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="15" letter-spacing="1">TWO AGENTS  /  FOUR SIGNALS  /  UNSEEN PEOPLE</text>
+</svg>
