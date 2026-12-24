@@ -2,7 +2,7 @@
 <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#FFF8EC"/></linearGradient></defs>
 <rect width="1280" height="780" rx="26" fill="url(#bg)"/>
 <text x="640" y="52" text-anchor="middle" font-family="Segoe UI, Arial" font-size="31" font-weight="800" fill="#0B2239">How NeuroPulse Works — Step by Step</text>
-<text x="640" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="18" font-weight="500" fill="#163A5F">Follow the gold dot: body signals become a stress estimate, then a clinical summary.</text>
+<text x="640" y="84" text-anchor="middle" font-family="Segoe UI, Arial" font-size="18" font-weight="500" fill="#163A5F">Follow the coral dot: body signals become a stress estimate, then a clinical summary.</text>
 <circle cx="90" cy="128" r="17" fill="#FF8A7A"/><text x="90" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#FFF8EC">1</text>
 <text x="118" y="135" text-anchor="start" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#0B2239">Body signals</text>
 <rect x="46" y="152" width="214" height="88" rx="18" fill="url(#cardg4)" stroke="#FF8A7A" filter="url(#cardShadow)" stroke-width="2.5"/><rect x="56" y="170" width="6" height="44" rx="3" fill="#FF8A7A" opacity="0.9"/><circle cx="240" cy="172" r="5" fill="#FF8A7A"><animate attributeName="opacity" values="1;0.3;1" dur="2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="240" cy="172" r="10" fill="none" stroke="#FF8A7A" stroke-opacity="0.35"/>

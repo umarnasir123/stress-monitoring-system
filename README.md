@@ -342,7 +342,7 @@ in this project.
 
 ```bash
 git clone https://github.com/umarnasir123/stress-monitoring-system.git
-cd neuropulse-stress-monitor
+cd stress-monitoring-system
 pip install -r requirements.txt
 streamlit run app.py
 ```
