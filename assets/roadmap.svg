@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="700" viewBox="0 0 1280 700" role="img" aria-label="NeuroPulse roadmap journey">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDFBF4"/><stop offset="1" stop-color="#F1F6EE"/></linearGradient></defs>
+<rect width="1280" height="700" rx="26" fill="url(#bg)"/>
+<text x="640" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="800" fill="#173B2A">The Road Ahead</text>
+<text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="500" fill="#5E7A6B">Four milestones from research prototype to validated system.</text>
+<path d="M120,560 C320,560 300,360 520,360 C740,360 720,560 920,470 C1040,416 1080,300 1160,210" fill="none" stroke="#3E7C59" stroke-opacity="0.28" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 22"><animate attributeName="stroke-dashoffset" values="48;0" dur="1.6s" repeatCount="indefinite"/></path>
+<circle r="9" fill="#E9C46A" stroke="#FFFFFF" stroke-width="3"><animateMotion dur="11s" repeatCount="indefinite" path="M120,560 C320,560 300,360 520,360 C740,360 720,560 920,470 C1040,416 1080,300 1160,210"/></circle>
+<circle cx="120" cy="560" r="26" fill="#123E2A"/>
+<text x="120" y="569" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#FFFFFF">▶</text>
+<text x="120" y="612" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#173B2A">Today</text>
+<text x="120" y="636" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="550" fill="#5E7A6B">v1.0 live</text>
+<line x1="1160" y1="210" x2="1160" y2="140" stroke="#173B2A" stroke-width="4"/>
+<polygon points="1160,140 1212,154 1160,170" fill="#E76F51"><animate attributeName="points" values="1160,140 1212,154 1160,170;1160,140 1204,148 1160,170;1160,140 1212,154 1160,170" dur="1.6s" repeatCount="indefinite"/></polygon>
+<rect x="150" y="300" width="300" height="168" rx="20" fill="#EAF6F1" stroke="#2A9D8F" stroke-width="2.5"/>
+<circle cx="184" cy="334" r="18" fill="#2A9D8F"/>
+<text x="184" y="341" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FFFFFF">1</text>
+<text x="300" y="352" text-anchor="middle" font-family="Segoe UI, Arial" font-size="36" font-weight="400" fill="#1F2A24">🎲</text>
+<text x="300" y="392" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#173B2A">Multi-Seed Splits</text>
+<text x="300" y="420" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">Many participant splits</text>
+<text x="300" y="444" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">confidence intervals</text>
+<text x="300" y="468" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">no single-split luck</text>
+<rect x="430" y="150" width="300" height="168" rx="20" fill="#FDECEA" stroke="#E76F51" stroke-width="2.5"/>
+<circle cx="464" cy="184" r="18" fill="#E76F51"/>
+<text x="464" y="191" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FFFFFF">2</text>
+<text x="580" y="202" text-anchor="middle" font-family="Segoe UI, Arial" font-size="36" font-weight="400" fill="#1F2A24">🌡️</text>
+<text x="580" y="242" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#173B2A">Advance in Live App</text>
+<text x="580" y="270" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">Serve EDA + TEMP</text>
+<text x="580" y="294" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">multimodal system</text>
+<text x="580" y="318" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">in the Streamlit app</text>
+<rect x="700" y="300" width="300" height="168" rx="20" fill="#EFEDFC" stroke="#7B6FD6" stroke-width="2.5"/>
+<circle cx="734" cy="334" r="18" fill="#7B6FD6"/>
+<text x="734" y="341" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FFFFFF">3</text>
+<text x="850" y="352" text-anchor="middle" font-family="Segoe UI, Arial" font-size="36" font-weight="400" fill="#1F2A24">⌚</text>
+<text x="850" y="392" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#173B2A">Wearable Streaming</text>
+<text x="850" y="420" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">On-device inference</text>
+<text x="850" y="444" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">real-time signals</text>
+<text x="850" y="468" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">from a wrist device</text>
+<rect x="880" y="330" width="300" height="168" rx="20" fill="#FFF3D6" stroke="#C9930A" stroke-width="2.5"/>
+<circle cx="914" cy="364" r="18" fill="#C9930A"/>
+<text x="914" y="371" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FFFFFF">4</text>
+<text x="1030" y="382" text-anchor="middle" font-family="Segoe UI, Arial" font-size="36" font-weight="400" fill="#1F2A24">🌍</text>
+<text x="1030" y="422" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#173B2A">External Validation</text>
+<text x="1030" y="450" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">Independent cohort</text>
+<text x="1030" y="474" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">new people, new place</text>
+<text x="1030" y="498" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14.5" font-weight="550" fill="#41624F">the ultimate test</text>
+<text x="640" y="672" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#41624F">Each milestone keeps the same rule: held-out participants, honest numbers.</text>
+</svg>

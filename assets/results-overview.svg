@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300">
+<rect width="920" height="300" fill="#FAF6EF"/>
+<text x="20" y="36" font-size="21" font-weight="bold" fill="#213B30">Leakage-free held-out-participant results (70/30 participant split)</text>
+<line x1="629" y1="52" x2="629" y2="262" stroke="#B3543F" stroke-dasharray="6 5" stroke-width="2"/>
+<text x="637" y="66" font-size="13" fill="#B3543F">Majority-class accuracy 66.55% (F1 = 0)</text>
+<text x="20" y="84" font-size="15" fill="#213B30">Base paper RF</text><rect x="230" y="70" width="345" height="18" rx="4" fill="#8A7B68"/><text x="583" y="84" font-size="14" fill="#213B30">Acc 57.56%</text><rect x="230" y="94" width="207" height="18" rx="4" fill="#8A7B68" opacity="0.45"/><text x="445" y="108" font-size="14" fill="#213B30">F1 0.345</text><text x="20" y="146" font-size="15" fill="#213B30">Proposed Soft Voting</text><rect x="230" y="132" width="364" height="18" rx="4" fill="#5B7A67"/><text x="602" y="146" font-size="14" fill="#213B30">Acc 60.69%</text><rect x="230" y="156" width="175" height="18" rx="4" fill="#5B7A67" opacity="0.45"/><text x="413" y="170" font-size="14" fill="#213B30">F1 0.292</text><text x="20" y="208" font-size="15" fill="#213B30">NeuroPulse Advance</text><rect x="230" y="194" width="385" height="18" rx="4" fill="#213B30"/><text x="623" y="208" font-size="14" fill="#213B30">Acc 64.17%</text><rect x="230" y="218" width="271" height="18" rx="4" fill="#213B30" opacity="0.45"/><text x="509" y="232" font-size="14" fill="#213B30">F1 0.452</text>
+<text x="20" y="288" font-size="13" fill="#5B7A67">Accuracy alone is misleading under class imbalance; F1 and ROC-AUC are reported alongside it. Source: results/all_experiment_results.csv</text>
+</svg>

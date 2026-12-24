@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Repository structure illustrated map">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDFBF4"/><stop offset="1" stop-color="#F1F6EE"/></linearGradient>
+<linearGradient id="root" x1="0" x2="1"><stop offset="0" stop-color="#123E2A"/><stop offset="1" stop-color="#1B5A3B"/></linearGradient></defs>
+<rect width="1280" height="720" rx="26" fill="url(#bg)"/>
+<text x="640" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="31" font-weight="800" fill="#173B2A">Repository Map — Where Everything Lives</text>
+<text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="500" fill="#5E7A6B">One repo, six neighbourhoods. Follow the gold dot on the tour.</text>
+<rect x="420" y="112" width="440" height="86" rx="22" fill="url(#root)"/>
+<text x="640" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="22" font-weight="800" fill="#FFFFFF">💓 neuropulse-stress-monitor</text>
+<text x="640" y="178" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="600" fill="#BFE3D2">README · CITATION.cff · LICENSE</text>
+<path d="M640,198 V252 M232,252 H1048 M232,252 V292 M640,252 V292 M1048,252 V292 M232,252 V522 M640,252 V522 M1048,252 V522" fill="none" stroke="#3E7C59" stroke-opacity="0.4" stroke-width="3.5" stroke-dasharray="8 8"><animate attributeName="stroke-dashoffset" values="32;0" dur="1.2s" repeatCount="indefinite"/></path>
+<circle r="7" fill="#E9C46A" stroke="#FFFFFF" stroke-width="2.5"><animateMotion dur="9s" repeatCount="indefinite" path="M70,482 H1210 V500 H70 V482"/></circle>
+<rect x="56" y="292" width="352" height="150" rx="20" fill="#FDECEA" stroke="#E76F51" stroke-width="2.5"/>
+<circle cx="108" cy="344" r="30" fill="#FFFFFF" stroke="#E76F51" stroke-width="2.5"><animate attributeName="r" values="30;33;30" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="108" y="356" text-anchor="middle" font-family="Segoe UI, Arial" font-size="28" font-weight="400" fill="#1F2A24">📱</text>
+<text x="154" y="352" text-anchor="start" font-family="'Courier New', monospace" font-size="21" font-weight="800" fill="#173B2A">app.py + app/</text>
+<text x="232" y="398" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Live Streamlit app</text>
+<text x="232" y="424" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Dash clinical UI</text>
+<rect x="464" y="292" width="352" height="150" rx="20" fill="#EFEDFC" stroke="#7B6FD6" stroke-width="2.5"/>
+<circle cx="516" cy="344" r="30" fill="#FFFFFF" stroke="#7B6FD6" stroke-width="2.5"><animate attributeName="r" values="30;33;30" dur="2.6999999999999997s" repeatCount="indefinite"/></circle>
+<text x="516" y="356" text-anchor="middle" font-family="Segoe UI, Arial" font-size="28" font-weight="400" fill="#1F2A24">🧪</text>
+<text x="562" y="352" text-anchor="start" font-family="'Courier New', monospace" font-size="21" font-weight="800" fill="#173B2A">experiments/</text>
+<text x="640" y="398" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Colab notebooks</text>
+<text x="640" y="424" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">complete pipeline script</text>
+<rect x="872" y="292" width="352" height="150" rx="20" fill="#EAF6F1" stroke="#2A9D8F" stroke-width="2.5"/>
+<circle cx="924" cy="344" r="30" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="2.5"><animate attributeName="r" values="30;33;30" dur="3.0s" repeatCount="indefinite"/></circle>
+<text x="924" y="356" text-anchor="middle" font-family="Segoe UI, Arial" font-size="28" font-weight="400" fill="#1F2A24">📊</text>
+<text x="970" y="352" text-anchor="start" font-family="'Courier New', monospace" font-size="21" font-weight="800" fill="#173B2A">results/</text>
+<text x="1048" y="398" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Raw result CSVs</text>
+<text x="1048" y="424" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">every headline number</text>
+<rect x="56" y="522" width="352" height="150" rx="20" fill="#FFF6E5" stroke="#E9A13B" stroke-width="2.5"/>
+<circle cx="108" cy="574" r="30" fill="#FFFFFF" stroke="#E9A13B" stroke-width="2.5"><animate attributeName="r" values="30;33;30" dur="3.3s" repeatCount="indefinite"/></circle>
+<text x="108" y="586" text-anchor="middle" font-family="Segoe UI, Arial" font-size="28" font-weight="400" fill="#1F2A24">📄</text>
+<text x="154" y="582" text-anchor="start" font-family="'Courier New', monospace" font-size="21" font-weight="800" fill="#173B2A">reports/</text>
+<text x="232" y="628" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Colab-generated</text>
+<text x="232" y="654" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">PDF reports</text>
+<rect x="464" y="522" width="352" height="150" rx="20" fill="#FFF3D6" stroke="#C9930A" stroke-width="2.5"/>
+<circle cx="516" cy="574" r="30" fill="#FFFFFF" stroke="#C9930A" stroke-width="2.5"><animate attributeName="r" values="30;33;30" dur="3.5999999999999996s" repeatCount="indefinite"/></circle>
+<text x="516" y="586" text-anchor="middle" font-family="Segoe UI, Arial" font-size="28" font-weight="400" fill="#1F2A24">🎨</text>
+<text x="562" y="582" text-anchor="start" font-family="'Courier New', monospace" font-size="21" font-weight="800" fill="#173B2A">assets/</text>
+<text x="640" y="628" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Animated diagrams</text>
+<text x="640" y="654" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">evidence figures</text>
+<rect x="872" y="522" width="352" height="150" rx="20" fill="#EAF6F1" stroke="#3E7C59" stroke-width="2.5"/>
+<circle cx="924" cy="574" r="30" fill="#FFFFFF" stroke="#3E7C59" stroke-width="2.5"><animate attributeName="r" values="30;33;30" dur="3.9s" repeatCount="indefinite"/></circle>
+<text x="924" y="586" text-anchor="middle" font-family="Segoe UI, Arial" font-size="28" font-weight="400" fill="#1F2A24">📚</text>
+<text x="970" y="582" text-anchor="start" font-family="'Courier New', monospace" font-size="21" font-weight="800" fill="#173B2A">docs/</text>
+<text x="1048" y="628" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Methodology · Results</text>
+<text x="1048" y="654" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Ethics · Deployment</text>
+<text x="640" y="700" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="600" fill="#41624F">data/ holds download instructions only — the dataset itself is linked, not redistributed.</text>
+</svg>

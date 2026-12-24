@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="130" viewBox="0 0 1280 130">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0B2A1D"/><stop offset="0.5" stop-color="#1B5A3B"/><stop offset="1" stop-color="#0B2A1D"/></linearGradient></defs>
+<path d="M0,70 C220,20 420,120 640,70 C860,20 1060,120 1280,70 L1280,130 L0,130 Z" fill="url(#g)">
+<animate attributeName="d" values="M0,70 C220,20 420,120 640,70 C860,20 1060,120 1280,70 L1280,130 L0,130 Z;M0,55 C220,110 420,15 640,60 C860,110 1060,15 1280,55 L1280,130 L0,130 Z;M0,70 C220,20 420,120 640,70 C860,20 1060,120 1280,70 L1280,130 L0,130 Z" dur="7s" repeatCount="indefinite"/></path>
+<text x="640" y="92" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="700" fill="#E4F5EC">NeuroPulse — measured honestly, built to generalise.</text>
+</svg>

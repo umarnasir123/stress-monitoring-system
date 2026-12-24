@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680" role="img" aria-label="What we contributed, illustrated">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDFBF4"/><stop offset="1" stop-color="#F1F6EE"/></linearGradient></defs>
+<rect width="1280" height="680" rx="26" fill="url(#bg)"/>
+<text x="640" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="800" fill="#173B2A">What We Contributed</text>
+<text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="18" font-weight="500" fill="#5E7A6B">Six additions on top of the base paper — each one measurable.</text>
+<path d="M240,224 H1040 V462 H240 V224" fill="none" stroke="#3E7C59" stroke-opacity="0.22" stroke-width="3.5" stroke-dasharray="8 8"><animate attributeName="stroke-dashoffset" values="32;0" dur="1.2s" repeatCount="indefinite"/></path>
+<circle r="7" fill="#E9C46A" stroke="#FFFFFF" stroke-width="2.5"><animateMotion dur="8s" repeatCount="indefinite" path="M240,224 H1040 V462 H240 V224"/></circle>
+<rect x="56" y="118" width="376" height="214" rx="22" fill="#FDECEA" stroke="#E76F51" stroke-width="2.5"/>
+<circle cx="94" cy="156" r="19" fill="#E76F51"/>
+<text x="94" y="163" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#FFFFFF">1</text>
+<circle cx="244" cy="172" r="34" fill="#FFFFFF" stroke="#E76F51" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="244" y="185" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">🔍</text>
+<text x="244" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Leakage Audit</text>
+<text x="244" y="270" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Same pipeline, two regimes</text>
+<text x="244" y="295" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">how much performance is</text>
+<text x="244" y="320" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">participant memorisation?</text>
+<path d="M382,296 l10,10 l18,-20" fill="none" stroke="#E76F51" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="42" stroke-dashoffset="42"><animate attributeName="stroke-dashoffset" values="42;0;0;42" keyTimes="0;0.25;0.85;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></path>
+<rect x="464" y="118" width="376" height="214" rx="22" fill="#EAF6F1" stroke="#2A9D8F" stroke-width="2.5"/>
+<circle cx="502" cy="156" r="19" fill="#2A9D8F"/>
+<text x="502" y="163" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#FFFFFF">2</text>
+<circle cx="652" cy="172" r="34" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="2.5999999999999996s" repeatCount="indefinite"/></circle>
+<text x="652" y="185" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">🌲</text>
+<text x="652" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Tuned XGBoost + Voting</text>
+<text x="652" y="270" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">AdaBoost replaced</text>
+<text x="652" y="295" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Random Forest retained</text>
+<text x="652" y="320" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">tuned on training people only</text>
+<path d="M790,296 l10,10 l18,-20" fill="none" stroke="#2A9D8F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="42" stroke-dashoffset="42"><animate attributeName="stroke-dashoffset" values="42;0;0;42" keyTimes="0;0.25;0.85;1" dur="6s" begin="0.6s" repeatCount="indefinite"/></path>
+<rect x="872" y="118" width="376" height="214" rx="22" fill="#EFEDFC" stroke="#7B6FD6" stroke-width="2.5"/>
+<circle cx="910" cy="156" r="19" fill="#7B6FD6"/>
+<text x="910" y="163" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#FFFFFF">3</text>
+<circle cx="1060" cy="172" r="34" fill="#FFFFFF" stroke="#7B6FD6" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="1060" y="185" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">💓</text>
+<text x="1060" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Advance System</text>
+<text x="1060" y="270" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">EDA + TEMP signals</text>
+<text x="1060" y="295" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">personalised baseline deltas</text>
+<text x="1060" y="320" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">features that transfer</text>
+<path d="M1198,296 l10,10 l18,-20" fill="none" stroke="#7B6FD6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="42" stroke-dashoffset="42"><animate attributeName="stroke-dashoffset" values="42;0;0;42" keyTimes="0;0.25;0.85;1" dur="6s" begin="1.2s" repeatCount="indefinite"/></path>
+<rect x="56" y="356" width="376" height="214" rx="22" fill="#FFF6E5" stroke="#E9A13B" stroke-width="2.5"/>
+<circle cx="94" cy="394" r="19" fill="#E9A13B"/>
+<text x="94" y="401" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#FFFFFF">4</text>
+<circle cx="244" cy="410" r="34" fill="#FFFFFF" stroke="#E9A13B" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="3.1999999999999997s" repeatCount="indefinite"/></circle>
+<text x="244" y="423" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">⏱️</text>
+<text x="244" y="478" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Real-Time Ready</text>
+<text x="244" y="508" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Causal 60s smoothing</text>
+<text x="244" y="533" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">threshold chosen out-of-fold</text>
+<text x="244" y="558" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">never on test data</text>
+<path d="M382,534 l10,10 l18,-20" fill="none" stroke="#E9A13B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="42" stroke-dashoffset="42"><animate attributeName="stroke-dashoffset" values="42;0;0;42" keyTimes="0;0.25;0.85;1" dur="6s" begin="1.7999999999999998s" repeatCount="indefinite"/></path>
+<rect x="464" y="356" width="376" height="214" rx="22" fill="#EAF6F1" stroke="#3E7C59" stroke-width="2.5"/>
+<circle cx="502" cy="394" r="19" fill="#3E7C59"/>
+<text x="502" y="401" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#FFFFFF">5</text>
+<circle cx="652" cy="410" r="34" fill="#FFFFFF" stroke="#3E7C59" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="652" y="423" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">🖥️</text>
+<text x="652" y="478" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Two Production UIs</text>
+<text x="652" y="508" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Streamlit live app + Dash</text>
+<text x="652" y="533" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">1-page clinical PDF</text>
+<text x="652" y="558" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">labelled LLM fallback</text>
+<path d="M790,534 l10,10 l18,-20" fill="none" stroke="#3E7C59" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="42" stroke-dashoffset="42"><animate attributeName="stroke-dashoffset" values="42;0;0;42" keyTimes="0;0.25;0.85;1" dur="6s" begin="2.4s" repeatCount="indefinite"/></path>
+<rect x="872" y="356" width="376" height="214" rx="22" fill="#FFF3D6" stroke="#C9930A" stroke-width="2.5"/>
+<circle cx="910" cy="394" r="19" fill="#C9930A"/>
+<text x="910" y="401" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="800" fill="#FFFFFF">6</text>
+<circle cx="1060" cy="410" r="34" fill="#FFFFFF" stroke="#C9930A" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="3.8s" repeatCount="indefinite"/></circle>
+<text x="1060" y="423" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">📦</text>
+<text x="1060" y="478" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Reproducibility Pack</text>
+<text x="1060" y="508" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">Notebooks + scripts</text>
+<text x="1060" y="533" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">result CSVs + figures</text>
+<text x="1060" y="558" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#41624F">rerun everything in Colab</text>
+<path d="M1198,534 l10,10 l18,-20" fill="none" stroke="#C9930A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="42" stroke-dashoffset="42"><animate attributeName="stroke-dashoffset" values="42;0;0;42" keyTimes="0;0.25;0.85;1" dur="6s" begin="3.0s" repeatCount="indefinite"/></path>
+<text x="640" y="640" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#41624F">Base paper preserved · our contribution measured · nothing inflated.</text>
+</svg>

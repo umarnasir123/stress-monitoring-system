@@ -1,0 +1,13 @@
+# NeuroPulse AI — base-paper stack + my XGBoost/ensemble strategies
+# Dataset: https://github.com/italha-d/Stress-Predict-Dataset
+dash>=2.14
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+xgboost>=2.0
+lightgbm>=4.0
+matplotlib>=3.7
+seaborn>=0.12
+reportlab>=4.0
+requests>=2.31
+pytest>=7.0  # tests

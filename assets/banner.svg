@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="NeuroPulse — Leakage-Aware Agentic Stress Monitoring">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07150F"/>
+      <stop offset="0.45" stop-color="#0E2E21"/>
+      <stop offset="0.78" stop-color="#16402E"/>
+      <stop offset="1" stop-color="#1E5B3E"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#EAF6EF"/>
+      <stop offset="1" stop-color="#A9DFC2"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#57C98B"/>
+      <stop offset="0.45" stop-color="#E9C46A"/>
+      <stop offset="0.72" stop-color="#F4A261"/>
+      <stop offset="1" stop-color="#57C98B"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.85" cy="0.08" r="0.55">
+      <stop offset="0" stop-color="#57C98B" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#57C98B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.08" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#E9C46A" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#E9C46A" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="frame"><rect width="1280" height="420" rx="26"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+    <rect width="1280" height="420" fill="url(#glowA)"/>
+    <rect width="1280" height="420" fill="url(#glowB)"/>
+
+    <!-- blueprint grid -->
+    <g stroke="#FFFFFF" stroke-opacity="0.055">
+      <path d="M0 70H1280M0 140H1280M0 210H1280M0 280H1280M0 350H1280"/>
+      <path d="M128 0V420M256 0V420M384 0V420M512 0V420M640 0V420M768 0V420M896 0V420M1024 0V420M1152 0V420"/>
+    </g>
+
+    <!-- orbit rings -->
+    <g fill="none" stroke="#7FD1A8" stroke-opacity="0.20">
+      <circle cx="1085" cy="105" r="150"/>
+      <circle cx="1085" cy="105" r="108" stroke-opacity="0.14"/>
+      <circle cx="1085" cy="105" r="66" stroke-opacity="0.10"/>
+    </g>
+    <circle cx="1085" cy="105" r="34" fill="#0E2E21" stroke="#E9C46A" stroke-width="2.5"/>
+    <polyline points="1062,105 1074,105 1080,90 1088,120 1094,105 1108,105"
+      fill="none" stroke="#E9C46A" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="985" cy="42" r="5" fill="#7FD1A8"/>
+    <circle cx="1192" cy="196" r="4" fill="#E9C46A"/>
+    <circle cx="1150" cy="18" r="3" fill="#FFFFFF" fill-opacity="0.8"/>
+
+    <!-- layered pulse waveform -->
+    <polyline points="-20,338 150,338 200,338 232,286 268,372 302,308 326,338 470,338 512,338 542,292 574,368 604,312 626,338 1300,338"
+      fill="none" stroke="#57C98B" stroke-opacity="0.35" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" filter="url(#soft)"/>
+    <polyline points="-20,338 150,338 200,338 232,286 268,372 302,308 326,338 470,338 512,338 542,292 574,368 604,312 626,338 1300,338"
+      fill="none" stroke="url(#pulse)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <animate attributeName="stroke-dasharray" values="0 2400;2400 0" dur="4.5s" repeatCount="indefinite"/>
+    </polyline>
+    <circle cx="574" cy="368" r="8" fill="#E9C46A" stroke="#0E2E21" stroke-width="3"/>
+    <circle cx="232" cy="286" r="6" fill="#7FD1A8" stroke="#0E2E21" stroke-width="3"/>
+
+    <!-- eyebrow -->
+    <rect x="72" y="56" width="318" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.08" stroke="#7FD1A8" stroke-opacity="0.55"/>
+    <circle cx="94" cy="73" r="5" fill="#57C98B"/>
+    <text x="108" y="79" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.4" fill="#BFE3D2">AGENTIC AI · HEALTHCARE</text>
+
+    <!-- title -->
+    <text x="68" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="-1" fill="url(#title)">NeuroPulse</text>
+    <rect x="74" y="188" width="118" height="6" rx="3" fill="#E9C46A"/>
+    <text x="74" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#D9F0E3">Leakage-Aware Agentic Stress Monitoring</text>
+    <text x="74" y="266" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#93BCA6">Two-agent AI · Held-out-participant evaluation · Reproducible research</text>
+
+    <!-- stat cards -->
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <g>
+        <rect x="730" y="238" width="152" height="74" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.22"/>
+        <text x="806" y="272" text-anchor="middle" font-size="30" font-weight="800" fill="#FFFFFF">0.452</text>
+        <text x="806" y="296" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1" fill="#A9DFC2">LEAKAGE-FREE F1</text>
+      </g>
+      <g>
+        <rect x="898" y="238" width="152" height="74" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.22"/>
+        <text x="974" y="272" text-anchor="middle" font-size="30" font-weight="800" fill="#E9C46A">0.631</text>
+        <text x="974" y="296" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1" fill="#A9DFC2">ROC-AUC</text>
+      </g>
+      <g>
+        <rect x="1066" y="238" width="152" height="74" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.22"/>
+        <text x="1142" y="272" text-anchor="middle" font-size="30" font-weight="800" fill="#FFFFFF">0</text>
+        <text x="1142" y="296" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1" fill="#A9DFC2">PARTICIPANT OVERLAP</text>
+      </g>
+    </g>
+
+    <text x="74" y="392" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#7FA893">Muhammad Ayan Ali &amp; Umar Nasir · Supervisor: Prof. Didar Hussain</text>
+    <text x="1206" y="392" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.8" fill="#E9C46A">LIVE APP · STREAMLIT</text>
+  </g>
+  <rect width="1278" height="418" x="1" y="1" rx="25" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
+</svg>

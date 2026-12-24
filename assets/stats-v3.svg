@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06150E"/><stop offset="0.55" stop-color="#0D2E20"/><stop offset="1" stop-color="#17573A"/></linearGradient>
+<radialGradient id="sglow" cx="0.92" cy="0" r="0.55"><stop offset="0" stop-color="#E9C46A" stop-opacity="0.18"/><stop offset="1" stop-color="#E9C46A" stop-opacity="0"/></radialGradient>
+<linearGradient id="barGold" x1="0" x2="1"><stop offset="0" stop-color="#B97E10"/><stop offset="0.6" stop-color="#E9C46A"/><stop offset="1" stop-color="#F6DC9A"/></linearGradient>
+<linearGradient id="barGreen" x1="0" x2="1"><stop offset="0" stop-color="#0E9F6E"/><stop offset="1" stop-color="#5CF2B8"/></linearGradient>
+<linearGradient id="barSage" x1="0" x2="1"><stop offset="0" stop-color="#4E7D63"/><stop offset="1" stop-color="#A9DFC2"/></linearGradient>
+<linearGradient id="barGrey" x1="0" x2="1"><stop offset="0" stop-color="#3E5548"/><stop offset="1" stop-color="#7E9A89"/></linearGradient>
+<filter id="barShadow" x="-5%" y="-60%" width="110%" height="220%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.4"/></filter>
+</defs>
+<rect width="1280" height="300" rx="24" fill="url(#bg)"/><rect width="1280" height="300" rx="24" fill="url(#sglow)"/><rect x="1" y="1" width="1278" height="298" rx="23" fill="none" stroke="#2EE59D" stroke-opacity="0.22" stroke-width="1.5"/><rect x="60" y="62" width="120" height="5" rx="2.5" fill="#E9C46A"/><line x1="430" y1="78" x2="430" y2="272" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="4 6"/><text x="430" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="600" fill="#7FA893">0.00</text><line x1="670" y1="78" x2="670" y2="272" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="4 6"/><text x="670" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="600" fill="#7FA893">0.25</text><line x1="910" y1="78" x2="910" y2="272" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="2" stroke-dasharray="4 6"/><text x="910" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="600" fill="#7FA893">0.50</text><line x1="1150" y1="78" x2="1150" y2="272" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="4 6"/><text x="1150" y="292" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="600" fill="#7FA893">0.75</text>
+<text x="60" y="52" font-family="Segoe UI, Arial" font-size="26" font-weight="800" fill="#FFFFFF">Leakage-free ROC-AUC — held-out participants</text>
+<text x="60" y="111" font-family="Segoe UI, Arial" font-size="19" font-weight="600" fill="#D9F0E3">⭐ Advance System</text>
+<rect x="430" y="89" width="720" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="89" width="605" height="26" rx="13" fill="url(#barGold)" filter="url(#barShadow)"><animate attributeName="width" values="0;605" keyTimes="0;1" dur="1.8s" fill="freeze"/></rect>
+<text x="1170" y="111" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#E9C46A">0.631</text>
+<text x="60" y="161" font-family="Segoe UI, Arial" font-size="19" font-weight="600" fill="#D9F0E3">Proposed Soft Voting</text>
+<rect x="430" y="139" width="720" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="139" width="505" height="26" rx="13" fill="url(#barGreen)" filter="url(#barShadow)"><animate attributeName="width" values="0;505" keyTimes="0;1" dur="1.8s" fill="freeze"/></rect>
+<text x="1170" y="161" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#2EE59D">0.527</text>
+<text x="60" y="211" font-family="Segoe UI, Arial" font-size="19" font-weight="600" fill="#D9F0E3">Base paper Random Forest</text>
+<rect x="430" y="189" width="720" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="189" width="497" height="26" rx="13" fill="url(#barSage)" filter="url(#barShadow)"><animate attributeName="width" values="0;497" keyTimes="0;1" dur="1.8s" fill="freeze"/></rect>
+<text x="1170" y="211" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#7FB69A">0.518</text>
+<text x="60" y="261" font-family="Segoe UI, Arial" font-size="19" font-weight="600" fill="#D9F0E3">Chance level</text>
+<rect x="430" y="239" width="720" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="239" width="480" height="26" rx="13" fill="url(#barGrey)" filter="url(#barShadow)"><animate attributeName="width" values="0;480" keyTimes="0;1" dur="1.8s" fill="freeze"/></rect>
+<text x="1170" y="261" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#5E7A6B">0.500</text>
+<circle cx="1035" cy="102" r="6" fill="#F6DC9A" stroke="#0B2A1D" stroke-width="2"/><circle cx="935" cy="152" r="6" fill="#5CF2B8" stroke="#0B2A1D" stroke-width="2"/><circle cx="927" cy="202" r="6" fill="#A9DFC2" stroke="#0B2A1D" stroke-width="2"/><circle cx="910" cy="252" r="6" fill="#7E9A89" stroke="#0B2A1D" stroke-width="2"/></svg>

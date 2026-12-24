@@ -1,0 +1,7 @@
+evaluation,model,accuracy_pct,precision_pct,recall_pct,f1_pct,roc_auc,tn,fp,fn,tp,n_test_samples
+"pooled_random_70_30 (optimistic, participant leakage)","Random Forest (100 trees, base-paper setting)",73.69,61.71,51.63,56.23,0.7767,19172,3538,5342,5703,33755
+participant_group_5fold (held-out participants),"Random Forest (100 trees, base-paper setting)",58.96,34.65,28.7,31.4,0.5266,55771,19930,26248,10567,112516
+within_participant_70_30 (mean over participants),"Random Forest (100 trees, base-paper setting)",92.1,89.0,86.54,87.69,0.9702,21537,1182,1488,9563,33770
+"pooled_random_70_30 (optimistic, participant leakage)","AdaBoost (200 depth-2 trees, practical setting)",67.28,0.0,0.0,0.0,0.6123,22710,0,11045,0,33755
+participant_group_5fold (held-out participants),"AdaBoost (200 depth-2 trees, practical setting)",67.28,49.85,1.75,3.39,0.5744,75052,649,36170,645,112516
+within_participant_70_30 (mean over participants),"AdaBoost (200 depth-2 trees, practical setting)",84.47,82.36,67.21,73.15,0.9093,21081,1638,3616,7435,33770

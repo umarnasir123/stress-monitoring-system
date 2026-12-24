@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/*.csv
+neuropulse_outputs/
+neuropulse_data_cache/
+.ipynb_checkpoints/
+.DS_Store

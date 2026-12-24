@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Notebook anyone can run it">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDFBF4"/><stop offset="1" stop-color="#EAF4EE"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#173B2A" flood-opacity="0.16"/></filter></defs>
+<rect width="1280" height="640" rx="28" fill="url(#bg)"/>
+<text x="640" y="58" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" font-weight="800" fill="#173B2A">One notebook. Every number. Anyone can run it.</text>
+<text x="640" y="92" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" fill="#41624F">Free Google Colab · Run all · ~6 minutes · both report PDFs download at the end</text>
+<rect x="90" y="130" width="700" height="430" rx="24" fill="#FFFFFF" stroke="#B9C9BE" filter="url(#sh)"/>
+<rect x="90" y="130" width="700" height="54" rx="24" fill="#173B2A"/>
+<circle cx="130" cy="157" r="10" fill="#E76F51"/>
+<circle cx="164" cy="157" r="10" fill="#E9C46A"/>
+<circle cx="198" cy="157" r="10" fill="#2EE59D"/>
+<text x="250" y="165" font-family="Segoe UI, Arial" font-size="16" font-weight="700" fill="#FFFFFF">NeuroPulse_Complete_Advance_System_Colab.ipynb</text>
+<rect x="125" y="205" width="630" height="44" rx="12" fill="#F4F8F5" stroke="#2A9D8F" stroke-opacity="0.55"/>
+<circle cx="152" cy="227" r="13" fill="#2A9D8F"><animate attributeName="r" values="13;15;13" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="152" y="233" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#FFFFFF">▶</text>
+<text x="180" y="234" font-family="Segoe UI, Arial" font-size="16" font-weight="700" fill="#173B2A">1 · Setup</text>
+<text x="430" y="234" font-family="Segoe UI, Arial" font-size="14" fill="#41624F">clone dataset · install</text>
+<text x="720" y="234" text-anchor="end" font-family="Segoe UI, Arial" font-size="15" font-weight="800" fill="#2A9D8F">✓</text>
+<rect x="125" y="261" width="630" height="44" rx="12" fill="#F4F8F5" stroke="#7FB69A" stroke-opacity="0.55"/>
+<circle cx="152" cy="283" r="13" fill="#7FB69A"><animate attributeName="r" values="13;15;13" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="152" y="289" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#FFFFFF">▶</text>
+<text x="180" y="290" font-family="Segoe UI, Arial" font-size="16" font-weight="700" fill="#173B2A">2 · Base paper</text>
+<text x="430" y="290" font-family="Segoe UI, Arial" font-size="14" fill="#41624F">RF + AdaBoost</text>
+<text x="720" y="290" text-anchor="end" font-family="Segoe UI, Arial" font-size="15" font-weight="800" fill="#7FB69A">✓</text>
+<rect x="125" y="317" width="630" height="44" rx="12" fill="#F4F8F5" stroke="#E76F51" stroke-opacity="0.55"/>
+<circle cx="152" cy="339" r="13" fill="#E76F51"><animate attributeName="r" values="13;15;13" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="152" y="345" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#FFFFFF">▶</text>
+<text x="180" y="346" font-family="Segoe UI, Arial" font-size="16" font-weight="700" fill="#173B2A">3 · Leakage audit</text>
+<text x="430" y="346" font-family="Segoe UI, Arial" font-size="14" fill="#41624F">prone vs free</text>
+<text x="720" y="346" text-anchor="end" font-family="Segoe UI, Arial" font-size="15" font-weight="800" fill="#E76F51">✓</text>
+<rect x="125" y="373" width="630" height="44" rx="12" fill="#F4F8F5" stroke="#C9930A" stroke-opacity="0.55"/>
+<circle cx="152" cy="395" r="13" fill="#C9930A"><animate attributeName="r" values="13;15;13" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="152" y="401" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#FFFFFF">▶</text>
+<text x="180" y="402" font-family="Segoe UI, Arial" font-size="16" font-weight="700" fill="#173B2A">4 · Proposed</text>
+<text x="430" y="402" font-family="Segoe UI, Arial" font-size="14" fill="#41624F">tuned XGBoost + voting</text>
+<text x="720" y="402" text-anchor="end" font-family="Segoe UI, Arial" font-size="15" font-weight="800" fill="#C9930A">✓</text>
+<rect x="125" y="429" width="630" height="44" rx="12" fill="#F4F8F5" stroke="#14665A" stroke-opacity="0.55"/>
+<circle cx="152" cy="451" r="13" fill="#14665A"><animate attributeName="r" values="13;15;13" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="152" y="457" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#FFFFFF">▶</text>
+<text x="180" y="458" font-family="Segoe UI, Arial" font-size="16" font-weight="700" fill="#173B2A">5 · Advance</text>
+<text x="430" y="458" font-family="Segoe UI, Arial" font-size="14" fill="#41624F">multimodal + deltas</text>
+<text x="720" y="458" text-anchor="end" font-family="Segoe UI, Arial" font-size="15" font-weight="800" fill="#14665A">✓</text>
+<rect x="125" y="485" width="630" height="44" rx="12" fill="#F4F8F5" stroke="#5E7A6B" stroke-opacity="0.55"/>
+<circle cx="152" cy="507" r="13" fill="#5E7A6B"><animate attributeName="r" values="13;15;13" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="152" y="513" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#FFFFFF">▶</text>
+<text x="180" y="514" font-family="Segoe UI, Arial" font-size="16" font-weight="700" fill="#173B2A">6 · Reports</text>
+<text x="430" y="514" font-family="Segoe UI, Arial" font-size="14" fill="#41624F">2 PDFs generated</text>
+<text x="720" y="514" text-anchor="end" font-family="Segoe UI, Arial" font-size="15" font-weight="800" fill="#5E7A6B">✓</text>
+<rect x="125" y="545" width="630" height="10" rx="5" fill="#DCE8DF"/><rect x="125" y="545" height="10" rx="5" fill="#C9930A"><animate attributeName="width" values="0;630" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="980" cy="215" r="62" fill="#FFF3D6" stroke="#C9930A" stroke-width="3" filter="url(#sh)"><animate attributeName="r" values="62;66;62" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="980" y="205" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30">▶</text>
+<text x="980" y="240" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#173B2A">RUN ALL</text>
+<rect x="850" y="320" width="340" height="76" rx="16" fill="#FFFFFF" stroke="#2A9D8F" filter="url(#sh)"/>
+<text x="880" y="354" font-family="Segoe UI, Arial" font-size="17" font-weight="750" fill="#173B2A">📄 Comparison PDF</text>
+<text x="880" y="378" font-family="Segoe UI, Arial" font-size="13" fill="#41624F">base vs advance</text>
+<path d="M 795 358 L 845 358" stroke="#C9930A" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.2s" repeatCount="indefinite"/></path>
+<rect x="850" y="412" width="340" height="76" rx="16" fill="#FFFFFF" stroke="#2A9D8F" filter="url(#sh)"/>
+<text x="880" y="446" font-family="Segoe UI, Arial" font-size="17" font-weight="750" fill="#173B2A">📄 Detailed Report PDF</text>
+<text x="880" y="470" font-family="Segoe UI, Arial" font-size="13" fill="#41624F">8 pages · evidence</text>
+<path d="M 795 450 L 845 450" stroke="#C9930A" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.2s" repeatCount="indefinite"/></path>
+<rect x="850" y="504" width="340" height="76" rx="16" fill="#FFFFFF" stroke="#2A9D8F" filter="url(#sh)"/>
+<text x="880" y="538" font-family="Segoe UI, Arial" font-size="17" font-weight="750" fill="#173B2A">📄 Results CSV</text>
+<text x="880" y="562" font-family="Segoe UI, Arial" font-size="13" fill="#41624F">every experiment</text>
+<path d="M 795 542 L 845 542" stroke="#C9930A" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.2s" repeatCount="indefinite"/></path>
+<circle r="6" fill="#E9C46A" stroke="#173B2A" stroke-width="2"><animateMotion dur="7s" repeatCount="indefinite" path="M 125 183 L 755 183 L 755 560 L 125 560 Z"/></circle>
+</svg>

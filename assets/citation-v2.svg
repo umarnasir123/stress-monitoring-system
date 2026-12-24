@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="How to cite NeuroPulse, illustrated">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDFBF4"/><stop offset="1" stop-color="#F1F6EE"/></linearGradient></defs>
+<rect width="1280" height="640" rx="26" fill="url(#bg)"/>
+<text x="640" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="31" font-weight="800" fill="#173B2A">How to Cite — Three Credits</text>
+<text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="500" fill="#5E7A6B">Good research stands on shoulders. Cite all three, and everyone gets credit.</text>
+
+
+<rect x="56" y="118" width="376" height="264" rx="22" fill="#EAF6F1" stroke="#2A9D8F" stroke-width="2.5"/>
+<circle cx="244" cy="172" r="34" fill="#FFFFFF" stroke="#2A9D8F" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="244" y="185" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">📄</text>
+<text x="244" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">1 · Base Paper</text>
+<text x="244" y="270" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="550" fill="#41624F">Iqbal, Curry &amp; Ullah (2026)</text>
+<text x="244" y="297" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="550" fill="#41624F">Agentic AI System for</text>
+<text x="244" y="324" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="550" fill="#41624F">Stress Monitoring</text>
+<text x="244" y="351" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="750" fill="#2A9D8F">DOI 10.1007/s44196-026-01215-0</text>
+<rect x="464" y="118" width="376" height="264" rx="22" fill="#EFEDFC" stroke="#7B6FD6" stroke-width="2.5"/>
+<circle cx="652" cy="172" r="34" fill="#FFFFFF" stroke="#7B6FD6" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="2.6999999999999997s" repeatCount="indefinite"/></circle>
+<text x="652" y="185" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">🗄️</text>
+<text x="652" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">2 · Dataset</text>
+<text x="652" y="270" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="550" fill="#41624F">Stress-Predict Dataset</text>
+<text x="652" y="297" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="550" fill="#41624F">Sensors 2022, 22, 8135</text>
+<text x="652" y="324" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="550" fill="#41624F">HR · RR · EDA · TEMP</text>
+<text x="652" y="351" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="750" fill="#7B6FD6">DOI 10.3390/s22218135</text>
+<rect x="872" y="118" width="376" height="264" rx="22" fill="#FFF3D6" stroke="#C9930A" stroke-width="2.5"/>
+<circle cx="1060" cy="172" r="34" fill="#FFFFFF" stroke="#C9930A" stroke-width="2.5"><animate attributeName="r" values="34;37;34" dur="3.0s" repeatCount="indefinite"/></circle>
+<text x="1060" y="185" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" font-weight="400" fill="#1F2A24">💓</text>
+<text x="1060" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">3 · This Repository</text>
+<text x="1060" y="270" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="550" fill="#41624F">NeuroPulse</text>
+<text x="1060" y="297" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="550" fill="#41624F">Ali &amp; Nasir</text>
+<text x="1060" y="324" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="550" fill="#41624F">Supervisor: Prof. Didar Hussain</text>
+<text x="1060" y="351" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13.5" font-weight="750" fill="#C9930A">CITATION.cff included</text>
+<rect x="190" y="424" width="900" height="128" rx="20" fill="#0B2A1D"/>
+<text x="640" y="466" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#E9C46A">BibTeX ready below — copy, paste, done.</text>
+<text x="640" y="500" text-anchor="middle" font-family="'Courier New', monospace" font-size="16" font-weight="600" fill="#BFE3D2">@article{iqbal2026agentic, ... }   @article{iqbal2022stresspredict, ... }</text>
+<rect x="1006" y="486" width="12" height="24" fill="#2EE59D"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="640" y="596" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="600" fill="#41624F">GitHub also shows a “Cite this repository” button from CITATION.cff — top right of the repo page.</text>
+<circle cx="447" cy="250" r="24" fill="#123E2A"><animate attributeName="r" values="22;26;22" dur="2s" repeatCount="indefinite"/></circle>
+<text x="447" y="259" text-anchor="middle" font-family="Segoe UI, Arial" font-size="26" font-weight="800" fill="#E9C46A">+</text>
+<circle cx="855" cy="250" r="24" fill="#123E2A"><animate attributeName="r" values="22;26;22" dur="2s" repeatCount="indefinite"/></circle>
+<text x="855" y="259" text-anchor="middle" font-family="Segoe UI, Arial" font-size="26" font-weight="800" fill="#E9C46A">+</text></svg>

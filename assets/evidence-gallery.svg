@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Evidence gallery guide, illustrated">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDFBF4"/><stop offset="1" stop-color="#F1F6EE"/></linearGradient></defs>
+<rect width="1280" height="720" rx="26" fill="url(#bg)"/>
+<text x="640" y="54" text-anchor="middle" font-family="Segoe UI, Arial" font-size="31" font-weight="800" fill="#173B2A">Evidence Gallery — What to Look For</text>
+<text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="500" fill="#5E7A6B">Five figures, five questions. The real charts are right below this guide.</text>
+<rect x="56" y="118" width="352" height="252" rx="22" fill="#FFF3D6" stroke="#C9930A" stroke-width="2.5"/>
+<circle cx="92" cy="154" r="18" fill="#C9930A"/>
+<text x="92" y="161" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FFFFFF">1</text>
+<text x="232" y="162" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Base vs Advance</text>
+<rect x="166" y="252" width="26" height="34" rx="5" fill="#C9930A" fill-opacity="0.45"><animate attributeName="height" values="6;34;34;6" keyTimes="0;0.25;0.9;1" dur="7s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="y" values="280;252;252;280" keyTimes="0;0.25;0.9;1" dur="7s" begin="0.0s" repeatCount="indefinite"/></rect><rect x="204" y="228" width="26" height="58" rx="5" fill="#C9930A" fill-opacity="0.63"><animate attributeName="height" values="6;58;58;6" keyTimes="0;0.25;0.9;1" dur="7s" begin="0.25s" repeatCount="indefinite"/><animate attributeName="y" values="280;228;228;280" keyTimes="0;0.25;0.9;1" dur="7s" begin="0.25s" repeatCount="indefinite"/></rect><rect x="242" y="242" width="26" height="44" rx="5" fill="#C9930A" fill-opacity="0.81"><animate attributeName="height" values="6;44;44;6" keyTimes="0;0.25;0.9;1" dur="7s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="y" values="280;242;242;280" keyTimes="0;0.25;0.9;1" dur="7s" begin="0.5s" repeatCount="indefinite"/></rect><rect x="280" y="214" width="26" height="72" rx="5" fill="#C9930A" fill-opacity="0.99"><animate attributeName="height" values="6;72;72;6" keyTimes="0;0.25;0.9;1" dur="7s" begin="0.75s" repeatCount="indefinite"/><animate attributeName="y" values="280;214;214;280" keyTimes="0;0.25;0.9;1" dur="7s" begin="0.75s" repeatCount="indefinite"/></rect>
+<text x="232" y="326" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="650" fill="#41624F">Look for: Advance ahead</text>
+<text x="232" y="350" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#5E7A6B">on F1 and ROC-AUC</text>
+<rect x="464" y="118" width="352" height="252" rx="22" fill="#FDECEA" stroke="#E76F51" stroke-width="2.5"/>
+<circle cx="500" cy="154" r="18" fill="#E76F51"/>
+<text x="500" y="161" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FFFFFF">2</text>
+<text x="640" y="162" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Leakage Inflation</text>
+<polyline points="560,274 600,228 640,254 680,212 720,202" fill="none" stroke="#E76F51" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="260" stroke-dashoffset="260"><animate attributeName="stroke-dashoffset" values="260;0;0;260" keyTimes="0;0.4;0.9;1" dur="7s" repeatCount="indefinite"/></polyline><circle cx="720" cy="202" r="6" fill="#E76F51"/>
+<text x="640" y="326" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="650" fill="#41624F">Look for: the drop when</text>
+<text x="640" y="350" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#5E7A6B">participants become unseen</text>
+<rect x="872" y="118" width="352" height="252" rx="22" fill="#EAF6F1" stroke="#2A9D8F" stroke-width="2.5"/>
+<circle cx="908" cy="154" r="18" fill="#2A9D8F"/>
+<text x="908" y="161" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FFFFFF">3</text>
+<text x="1048" y="162" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">ROC Curves</text>
+<line x1="978" y1="288" x2="1118" y2="198" stroke="#B9C9BE" stroke-width="2.5" stroke-dasharray="6 6"/><path d="M978,288 C1008,216 1058,200 1118,198" fill="none" stroke="#2A9D8F" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="280" stroke-dashoffset="280"><animate attributeName="stroke-dashoffset" values="280;0;0;280" keyTimes="0;0.4;0.9;1" dur="7s" repeatCount="indefinite"/></path>
+<text x="1048" y="326" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="650" fill="#41624F">Look for: Advance curve</text>
+<text x="1048" y="350" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#5E7A6B">furthest from the diagonal</text>
+<rect x="260" y="408" width="352" height="252" rx="22" fill="#EFEDFC" stroke="#7B6FD6" stroke-width="2.5"/>
+<circle cx="296" cy="444" r="18" fill="#7B6FD6"/>
+<text x="296" y="451" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FFFFFF">4</text>
+<text x="436" y="452" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Confusion Matrix</text>
+<rect x="384" y="488" width="48" height="48" rx="9" fill="#2A9D8F" fill-opacity="0.85"><animate attributeName="fill-opacity" values="0.85;1;0.85" dur="3.5s" begin="0.0s" repeatCount="indefinite"/></rect><rect x="440" y="488" width="48" height="48" rx="9" fill="#E76F51" fill-opacity="0.35"><animate attributeName="fill-opacity" values="0.35;0.6;0.35" dur="3.5s" begin="0.4s" repeatCount="indefinite"/></rect><rect x="384" y="544" width="48" height="48" rx="9" fill="#E76F51" fill-opacity="0.45"><animate attributeName="fill-opacity" values="0.45;0.7;0.45" dur="3.5s" begin="0.8s" repeatCount="indefinite"/></rect><rect x="440" y="544" width="48" height="48" rx="9" fill="#2A9D8F" fill-opacity="0.65"><animate attributeName="fill-opacity" values="0.65;0.9;0.65" dur="3.5s" begin="1.2000000000000002s" repeatCount="indefinite"/></rect>
+<text x="436" y="616" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="650" fill="#41624F">Look for: stress caught</text>
+<text x="436" y="640" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#5E7A6B">vs stress missed</text>
+<rect x="668" y="408" width="352" height="252" rx="22" fill="#FFF6E5" stroke="#E9A13B" stroke-width="2.5"/>
+<circle cx="704" cy="444" r="18" fill="#E9A13B"/>
+<text x="704" y="451" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="800" fill="#FFFFFF">5</text>
+<text x="844" y="452" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="800" fill="#173B2A">Signal Ablation</text>
+<polyline points="760,570 802,570 802,544 844,544 844,518 886,518 886,492 928,492" fill="none" stroke="#E9A13B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="320" stroke-dashoffset="320"><animate attributeName="stroke-dashoffset" values="320;0;0;320" keyTimes="0;0.45;0.9;1" dur="7s" repeatCount="indefinite"/></polyline><circle cx="802" cy="544" r="6" fill="#E9A13B"/><circle cx="844" cy="518" r="6" fill="#E9A13B"/><circle cx="886" cy="492" r="6" fill="#E9A13B"/>
+<text x="844" y="616" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="650" fill="#41624F">Look for: F1/AUC rising</text>
+<text x="844" y="640" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15.5" font-weight="550" fill="#5E7A6B">as signals are added</text>
+<circle r="7" fill="#E9C46A" stroke="#FFFFFF" stroke-width="2.5"><animateMotion dur="10s" repeatCount="indefinite" path="M232,244 H1048 V534 H844 V244"/></circle>
+<text x="640" y="696" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="650" fill="#41624F">Every figure is generated by the included notebook — no hand-drawn results.</text>
+</svg>

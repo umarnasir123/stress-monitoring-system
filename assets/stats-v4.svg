@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Leakage-free ROC-AUC comparison">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06150E"/><stop offset="0.55" stop-color="#0D2E20"/><stop offset="1" stop-color="#17573A"/></linearGradient>
+<radialGradient id="glow" cx="0.94" cy="0" r="0.55"><stop offset="0" stop-color="#E9C46A" stop-opacity="0.22"/><stop offset="1" stop-color="#E9C46A" stop-opacity="0"/></radialGradient>
+<linearGradient id="barGold" x1="0" x2="1"><stop offset="0" stop-color="#B97E10"/><stop offset="0.6" stop-color="#E9C46A"/><stop offset="1" stop-color="#F6DC9A"/></linearGradient>
+<linearGradient id="barGreen" x1="0" x2="1"><stop offset="0" stop-color="#0E9F6E"/><stop offset="1" stop-color="#5CF2B8"/></linearGradient>
+<linearGradient id="barSage" x1="0" x2="1"><stop offset="0" stop-color="#4E7D63"/><stop offset="1" stop-color="#A9DFC2"/></linearGradient>
+<linearGradient id="barGrey" x1="0" x2="1"><stop offset="0" stop-color="#3E5548"/><stop offset="1" stop-color="#7E9A89"/></linearGradient>
+<filter id="shadow" x="-5%" y="-60%" width="110%" height="220%"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.4"/></filter>
+</defs>
+<rect width="1280" height="440" rx="26" fill="url(#bg)"/><rect width="1280" height="440" rx="26" fill="url(#glow)"/>
+<rect x="1" y="1" width="1278" height="438" rx="25" fill="none" stroke="#2EE59D" stroke-opacity="0.25" stroke-width="1.5"/>
+<rect x="56" y="66" width="120" height="5" rx="2.5" fill="#E9C46A"/>
+<text x="56" y="54" font-family="Segoe UI, Arial" font-size="29" font-weight="800" fill="#FFFFFF">Leakage-Free ROC-AUC</text>
+<text x="56" y="94" font-family="Segoe UI, Arial" font-size="16" fill="#9CC9B2">Held-out participants · higher is better · 0.500 = chance</text>
+<text x="1224" y="54" text-anchor="end" font-family="Segoe UI, Arial" font-size="15" font-weight="800" letter-spacing="2" fill="#E9C46A">⭐ ADVANCE WINS</text>
+<line x1="430" y1="118" x2="430" y2="392" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="430" y="416" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="600" fill="#7FA893">0.00</text>
+<line x1="630" y1="118" x2="630" y2="392" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="630" y="416" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="600" fill="#7FA893">0.25</text>
+<line x1="830" y1="118" x2="830" y2="392" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="830" y="416" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="600" fill="#7FA893">0.50</text>
+<line x1="1030" y1="118" x2="1030" y2="392" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="4 6"/>
+<text x="1030" y="416" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="600" fill="#7FA893">0.75</text>
+<rect x="40" y="122" width="1200" height="58" rx="16" fill="#FFFFFF" fill-opacity="0.10" stroke="#E9C46A" stroke-opacity="0.65"/>
+<circle cx="84" cy="151" r="21" fill="#0B2A1D" stroke="#E9C46A" stroke-width="2"><animate attributeName="r" values="21;23;21" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="84" y="159" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19">⭐</text>
+<text x="120" y="149" font-family="Segoe UI, Arial" font-size="18" font-weight="750" fill="#FFFFFF">Advance System</text>
+<text x="120" y="169" font-family="Segoe UI, Arial" font-size="12.5" fill="#8FB8A4">personalised multimodal · soft voting</text>
+<rect x="430" y="138" width="600" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="138" width="504" height="26" rx="13" fill="url(#barGold)" filter="url(#shadow)"><animate attributeName="width" values="0;504" keyTimes="0;1" dur="1.8s" begin="0.0s" fill="freeze"/></rect>
+<circle cx="934" cy="151" r="6" fill="#E9C46A" stroke="#0B2A1D" stroke-width="2"/>
+<text x="1052" y="159" font-family="Segoe UI, Arial" font-size="22" font-weight="800" fill="#E9C46A">0.631</text>
+<rect x="1130" y="137" width="96" height="28" rx="14" fill="#E9C46A" fill-opacity="0.16" stroke="#E9C46A" stroke-opacity="0.55"/>
+<text x="1178" y="156" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#E9C46A">+0.113 vs base RF</text>
+<rect x="40" y="192" width="1200" height="58" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#2EE59D" stroke-opacity="0.22"/>
+<circle cx="84" cy="221" r="21" fill="#0B2A1D" stroke="#2EE59D" stroke-width="2"><animate attributeName="r" values="21;23;21" dur="2.6999999999999997s" repeatCount="indefinite"/></circle>
+<text x="84" y="229" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19">🗳️</text>
+<text x="120" y="219" font-family="Segoe UI, Arial" font-size="18" font-weight="750" fill="#FFFFFF">Proposed Soft Voting</text>
+<text x="120" y="239" font-family="Segoe UI, Arial" font-size="12.5" fill="#8FB8A4">RF + tuned XGBoost</text>
+<rect x="430" y="208" width="600" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="208" width="421" height="26" rx="13" fill="url(#barGreen)" filter="url(#shadow)"><animate attributeName="width" values="0;421" keyTimes="0;1" dur="1.8s" begin="0.18s" fill="freeze"/></rect>
+<circle cx="851" cy="221" r="6" fill="#2EE59D" stroke="#0B2A1D" stroke-width="2"/>
+<text x="1052" y="229" font-family="Segoe UI, Arial" font-size="22" font-weight="800" fill="#2EE59D">0.527</text>
+<rect x="1130" y="207" width="96" height="28" rx="14" fill="#2EE59D" fill-opacity="0.16" stroke="#2EE59D" stroke-opacity="0.55"/>
+<text x="1178" y="226" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#2EE59D">+0.009 vs base RF</text>
+<rect x="40" y="262" width="1200" height="58" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#A9DFC2" stroke-opacity="0.22"/>
+<circle cx="84" cy="291" r="21" fill="#0B2A1D" stroke="#A9DFC2" stroke-width="2"><animate attributeName="r" values="21;23;21" dur="3.0s" repeatCount="indefinite"/></circle>
+<text x="84" y="299" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19">🌲</text>
+<text x="120" y="289" font-family="Segoe UI, Arial" font-size="18" font-weight="750" fill="#FFFFFF">Base Paper Random Forest</text>
+<text x="120" y="309" font-family="Segoe UI, Arial" font-size="12.5" fill="#8FB8A4">HR + RR only</text>
+<rect x="430" y="278" width="600" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="278" width="414" height="26" rx="13" fill="url(#barSage)" filter="url(#shadow)"><animate attributeName="width" values="0;414" keyTimes="0;1" dur="1.8s" begin="0.36s" fill="freeze"/></rect>
+<circle cx="844" cy="291" r="6" fill="#A9DFC2" stroke="#0B2A1D" stroke-width="2"/>
+<text x="1052" y="299" font-family="Segoe UI, Arial" font-size="22" font-weight="800" fill="#A9DFC2">0.518</text>
+<rect x="1130" y="277" width="96" height="28" rx="14" fill="#A9DFC2" fill-opacity="0.16" stroke="#A9DFC2" stroke-opacity="0.55"/>
+<text x="1178" y="296" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#A9DFC2">reference</text>
+<rect x="40" y="332" width="1200" height="58" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#8AA695" stroke-opacity="0.22"/>
+<circle cx="84" cy="361" r="21" fill="#0B2A1D" stroke="#8AA695" stroke-width="2"><animate attributeName="r" values="21;23;21" dur="3.3s" repeatCount="indefinite"/></circle>
+<text x="84" y="369" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19">🎲</text>
+<text x="120" y="359" font-family="Segoe UI, Arial" font-size="18" font-weight="750" fill="#FFFFFF">Chance Level</text>
+<text x="120" y="379" font-family="Segoe UI, Arial" font-size="12.5" fill="#8FB8A4">coin-flip ranking</text>
+<rect x="430" y="348" width="600" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="348" width="400" height="26" rx="13" fill="url(#barGrey)" filter="url(#shadow)"><animate attributeName="width" values="0;400" keyTimes="0;1" dur="1.8s" begin="0.54s" fill="freeze"/></rect>
+<circle cx="830" cy="361" r="6" fill="#8AA695" stroke="#0B2A1D" stroke-width="2"/>
+<text x="1052" y="369" font-family="Segoe UI, Arial" font-size="22" font-weight="800" fill="#8AA695">0.500</text>
+<rect x="1130" y="347" width="96" height="28" rx="14" fill="#8AA695" fill-opacity="0.16" stroke="#8AA695" stroke-opacity="0.55"/>
+<text x="1178" y="366" text-anchor="middle" font-family="Segoe UI, Arial" font-size="10.5" font-weight="700" fill="#8AA695">0.500 baseline</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081B12"/><stop offset="1" stop-color="#14402C"/></linearGradient></defs>
+<rect width="1280" height="300" rx="24" fill="url(#bg)"/>
+<text x="60" y="52" font-family="Segoe UI, Arial" font-size="26" font-weight="800" fill="#FFFFFF">Leakage-free ROC-AUC — held-out participants</text>
+<text x="60" y="111" font-family="Segoe UI, Arial" font-size="19" font-weight="600" fill="#D9F0E3">⭐ Advance System</text>
+<rect x="430" y="89" width="720" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="89" width="605" height="26" rx="13" fill="#E9C46A"><animate attributeName="width" values="0;605;605;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="1170" y="111" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#E9C46A">0.631</text>
+<text x="60" y="161" font-family="Segoe UI, Arial" font-size="19" font-weight="600" fill="#D9F0E3">Proposed Soft Voting</text>
+<rect x="430" y="139" width="720" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="139" width="505" height="26" rx="13" fill="#2EE59D"><animate attributeName="width" values="0;505;505;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="1170" y="161" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#2EE59D">0.527</text>
+<text x="60" y="211" font-family="Segoe UI, Arial" font-size="19" font-weight="600" fill="#D9F0E3">Base paper Random Forest</text>
+<rect x="430" y="189" width="720" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="189" width="497" height="26" rx="13" fill="#7FB69A"><animate attributeName="width" values="0;497;497;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="1170" y="211" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#7FB69A">0.518</text>
+<text x="60" y="261" font-family="Segoe UI, Arial" font-size="19" font-weight="600" fill="#D9F0E3">Chance level</text>
+<rect x="430" y="239" width="720" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08"/>
+<rect x="430" y="239" width="480" height="26" rx="13" fill="#5E7A6B"><animate attributeName="width" values="0;480;480;0" keyTimes="0;0.18;0.94;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="1170" y="261" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#5E7A6B">0.500</text>
+</svg>

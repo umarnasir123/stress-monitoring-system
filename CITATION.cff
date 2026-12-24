@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the base paper and dataset."
+title: "NeuroPulse: Leakage-Aware Agentic Stress Monitoring"
+type: software
+authors:
+  - family-names: Ali
+    given-names: Muhammad Ayan
+  - family-names: Nasir
+    given-names: Umar
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+keywords:
+  - agentic AI
+  - stress monitoring
+  - wearable sensors
+  - data leakage
+  - XGBoost
+  - soft voting
+references:
+  - type: article
+    title: "Agentic AI System for Stress Monitoring: A Multi-agent Healthcare Crew"
+    authors:
+      - family-names: Iqbal
+        given-names: Talha
+      - family-names: Curry
+        given-names: Edward
+      - family-names: Ullah
+        given-names: Ihsan
+    journal: "International Journal of Computational Intelligence Systems"
+    year: 2026
+    doi: 10.1007/s44196-026-01215-0

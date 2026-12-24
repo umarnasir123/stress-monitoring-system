@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0B2A1D"/><stop offset="0.5" stop-color="#1B5A3B"/><stop offset="1" stop-color="#0B2A1D"/></linearGradient></defs>
+<path d="M0,60 C220,10 420,110 640,60 C860,10 1060,110 1280,60 L1280,170 L0,170 Z" fill="url(#g)">
+<animate attributeName="d" values="M0,60 C220,10 420,110 640,60 C860,10 1060,110 1280,60 L1280,170 L0,170 Z;M0,45 C220,100 420,5 640,50 C860,100 1060,5 1280,45 L1280,170 L0,170 Z;M0,60 C220,10 420,110 640,60 C860,10 1060,110 1280,60 L1280,170 L0,170 Z" dur="7s" repeatCount="indefinite"/></path>
+<text x="640" y="102" text-anchor="middle" font-family="Segoe UI, Arial" font-size="22" font-weight="800" fill="#FFFFFF">NeuroPulse — measured honestly, built to generalise.</text>
+<text x="640" y="134" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="600" fill="#E9C46A">Lead Contributor: Mr Muhammad Ayan Ali · Co-contributor: Umar Nasir · Supervisor: Prof. Didar Hussain</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="72" viewBox="0 0 1280 72">
+<rect width="1280" height="72" rx="18" fill="#0B2A1D"/>
+<text x="52" y="47" font-family="'Courier New', monospace" font-size="27" font-weight="700" fill="#E9C46A">&gt;_</text>
+<text x="640" y="46" text-anchor="middle" font-family="'Courier New', monospace" font-size="27" font-weight="700" fill="#BFE3D2" opacity="0">Leakage measured, not hidden.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.82;1" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></text>
+<text x="640" y="46" text-anchor="middle" font-family="'Courier New', monospace" font-size="27" font-weight="700" fill="#BFE3D2" opacity="0">Held-out participants. Honest numbers.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.82;1" dur="3.2s" begin="3.2s" repeatCount="indefinite"/></text>
+<text x="640" y="46" text-anchor="middle" font-family="'Courier New', monospace" font-size="27" font-weight="700" fill="#BFE3D2" opacity="0">Two agents. One clinical summary.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.82;1" dur="3.2s" begin="6.4s" repeatCount="indefinite"/></text>
+<text x="640" y="46" text-anchor="middle" font-family="'Courier New', monospace" font-size="27" font-weight="700" fill="#BFE3D2" opacity="0">Reproduce every number in Colab.<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.82;1" dur="3.2s" begin="9.600000000000001s" repeatCount="indefinite"/></text>
+
+<rect x="1170" y="24" width="13" height="27" fill="#2EE59D"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
